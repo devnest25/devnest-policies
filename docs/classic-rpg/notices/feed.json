@@ -1,4 +1,37 @@
 {
   "schema_version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "tester-thanks-20261208",
+      "kind": "notice",
+      "published_on": "2026-12-08",
+      "content": {
+        "ko": {
+          "title": "클래식 RPG 테스트에 참여해 주셔서 감사합니다",
+          "body": "클래식 RPG를 플레이해 주시는 테스터 여러분, 감사합니다. 보내주신 의견 덕분에 작은 화면에서도 사냥터를 한눈에 보고 채팅을 더 편하게 읽을 수 있도록 개선하고 있습니다. 플레이 중 불편한 점이 있다면 어떤 화면에서 발생했는지 함께 알려주세요."
+        },
+        "en": {
+          "title": "Thank you for testing Classic RPG",
+          "body": "Thank you for playing Classic RPG. Your feedback is helping us make hunting grounds easier to browse on small screens and chat messages easier to read. If you run into a problem, please let us know which screen you were on."
+        }
+      }
+    },
+    {
+      "id": "release-031-code8",
+      "kind": "patch",
+      "published_on": "2026-12-08",
+      "version_code": 8,
+      "version_name": "0.3.1",
+      "content": {
+        "ko": {
+          "title": "0.3.1 랭킹·채팅·사냥터 개선",
+          "body": "• 랭킹을 20명씩 볼 수 있습니다. 레벨 또는 체력 탭을 다시 누르면 순위가 갱신됩니다.\n• 전체채팅 배경을 어둡게 조정하고, 첫 줄부터 메시지가 보이도록 표시 공간을 넓혔습니다.\n• 표준 화면에서 사냥터 10곳을 스크롤 없이 볼 수 있습니다. 보스 재등장까지 남은 시간은 각 카드 중앙에 표시됩니다."
+        },
+        "en": {
+          "title": "0.3.1 Rankings, chat and hunting grounds",
+          "body": "• Rankings now show 20 players per page. Tap the Level or HP tab again to refresh the rankings.\n• World chat has a darker background and more room for messages, starting from the first line.\n• All 10 hunting grounds fit on a standard screen without scrolling. Each card shows the boss respawn timer in the center."
+        }
+      }
+    }
+  ]
 }
