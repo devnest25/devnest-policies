@@ -2,6 +2,23 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "release-050-code10",
+      "kind": "patch",
+      "published_on": "2026-12-09",
+      "version_code": 10,
+      "version_name": "0.5.0",
+      "content": {
+        "ko": {
+          "title": "0.5.0 · 공통 화면 개편과 채팅 스크롤 개선",
+          "body": "[화면]\n- 공통 창과 버튼, 탭을 석재·청동 디자인으로 개편하고 펫 화면을 다듬었습니다.\n- 버튼과 입력창, 명패 주변에 사각형 배경이 보이던 문제를 수정했습니다.\n- 랭킹 목록과 캐릭터 정보창을 읽기 쉽게 정리했습니다.\n\n[채팅]\n- 전체 채팅에서 새 메시지를 따라가거나 이전 대화를 읽을 때의 스크롤 동작을 개선했습니다.\n\n[보상]\n- 광고 시청 후 보상 지급이 중단됐을 때의 복구 처리를 개선했습니다.\n- 계정별 우편과 쿠폰으로 보상을 받을 수 있습니다.\n- 우편이나 쿠폰 보상을 받다가 중단된 경우 수령을 다시 시도할 수 있습니다."
+        },
+        "en": {
+          "title": "0.5.0 · Interface and chat scrolling improvements",
+          "body": "[Interface]\n- Updated windows, buttons, and tabs with a stone-and-bronze design and refined the pet screens.\n- Fixed rectangular backgrounds around buttons, input fields, and nameplates.\n- Made rankings and character information easier to read.\n\n[Chat]\n- Improved scrolling when following new chat messages or reading earlier conversations.\n\n[Rewards]\n- Improved recovery when reward delivery is interrupted after an ad.\n- You can receive rewards through account mail and coupons.\n- You can retry interrupted mail and coupon claims."
+        }
+      }
+    },
+    {
       "id": "tester-thanks-20261208",
       "kind": "notice",
       "published_on": "2026-12-08",
