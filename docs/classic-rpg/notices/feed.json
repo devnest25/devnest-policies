@@ -2,6 +2,23 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "release-060-code11",
+      "kind": "patch",
+      "published_on": "2026-12-09",
+      "version_code": 11,
+      "version_name": "0.6.0",
+      "content": {
+        "ko": {
+          "title": "0.6.0 · 휴식·절전과 스킬 개편",
+          "body": "[오프라인 휴식 버프]\n- 게임에 접속하지 않은 시간에 따라 휴식 시간이 쌓입니다.\n- 휴식 버프가 적용되는 동안 사냥 경험치와 정수 획득량이 증가합니다.\n\n[절전모드]\n- 메뉴에서 절전모드를 이용할 수 있습니다.\n- 절전모드 화면을 밀어서 게임 화면으로 돌아갈 수 있습니다.\n- 설정에서 절전모드 밝기를 조절할 수 있습니다.\n\n[스킬 개편]\n- 강타, 질풍검무, 생기순환, 포효를 10단계로 확장하고 효과와 성장 비용을 조정했습니다.\n- 액티브 스킬 장착과 자동 사용 설정 화면을 개선했습니다.\n- 패시브 스킬 구성과 화면을 개선했습니다.\n\n[상점 및 정수 교환소]\n- 상점의 전체 선택과 전리품 판매 조작을 개선했습니다.\n- 정수 교환소의 강화 항목과 화면 구성을 개선했습니다.\n\n[화면 및 편의성]\n- 공통 창과 버튼 디자인을 개선했습니다.\n- 우편함, 캐릭터 정보, 채팅, 랭킹 화면을 개선했습니다.\n- 기존 진행 정보와 스킬 장착 상태를 유지하도록 저장 기능을 개선했습니다."
+        },
+        "en": {
+          "title": "0.6.0 · Rest, power saving and skill improvements",
+          "body": "[Offline rest]\n- Accumulate rest time while away from the game.\n- Rest boosts hunting experience and essence rewards.\n\n[Power saving]\n- Enter power saving mode from the menu, and swipe to return to the game.\n- Adjust power saving brightness in Settings.\n\n[Skills]\n- Expanded Smash, Whirlwind Sword Dance, Vitality Circulation and Roar to 10 levels and adjusted their effects and costs.\n- Improved active skill slots, auto-use settings and passive skills.\n\n[Shop and essence exchange]\n- Improved select all, loot sales and essence upgrades.\n\n[Interface and convenience]\n- Improved shared windows, buttons, mailbox, character information, chat and rankings.\n- Updated saving to preserve existing progress and equipped skills."
+        }
+      }
+    },
+    {
       "id": "release-050-code10",
       "kind": "patch",
       "published_on": "2026-12-09",
