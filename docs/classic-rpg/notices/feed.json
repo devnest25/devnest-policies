@@ -2,6 +2,23 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "release-070-code13",
+      "kind": "patch",
+      "published_on": "2026-12-11",
+      "version_code": 13,
+      "version_name": "0.7.0",
+      "content": {
+        "ko": {
+          "title": "0.7.0 · 업적 18종 추가와 전투 화면 개선",
+          "body": "[업적]\n- 캐릭터 5종, 던전 6종, 기타 7종의 업적을 추가했습니다. 메뉴 → 업적에서 달성한 단계의 보상을 직접 받을 수 있습니다.\n- 수령 가능한 업적은 맨 위에 표시됩니다. 업데이트 후 활동부터 집계됩니다.\n\n[메뉴·전투]\n- 메뉴 15개를 한 열로 정리하고 능력치 상세 표시를 개선했습니다.\n- 포효·피버 연출, 스킬 입력과 수동 타기팅을 개선했습니다.\n- 절전모드에서 누적 획득 재화를 확인할 수 있습니다.\n\n[랭킹·저장]\n- 랭킹 조회에 실패하면 마지막으로 확인한 같은 계정의 순위를 유지하며 다시 조회할 수 있습니다.\n- 클라우드 백업이 더 최신이거나 최신 여부를 확인할 수 없으면 덮어쓰기 전에 확인창이 표시됩니다."
+        },
+        "en": {
+          "title": "0.7.0 · Achievements and combat updates",
+          "body": "[Achievements]\n- Added 18 achievements across Character, Dungeon and Other. Open Achievements from the menu to claim each tier’s reward. Claimable achievements appear first. Progress counts from this update onward.\n\n[Menu and combat]\n- Reorganized the 15 menu entries into a single list and improved detailed stats. Updated Roar and Fever effects, skill input and manual targeting.\n- Power-saving mode now shows accumulated currency gains.\n\n[Rankings and saves]\n- If a ranking refresh fails, the last known rank for the same account stays visible and you can retry.\n- Manual saving asks for confirmation before overwriting a newer cloud backup or one whose freshness cannot be verified."
+        }
+      }
+    },
+    {
       "id": "release-061-code12",
       "kind": "patch",
       "published_on": "2026-12-10",
