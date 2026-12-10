@@ -2,6 +2,23 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "release-061-code12",
+      "kind": "patch",
+      "published_on": "2026-12-10",
+      "version_code": 12,
+      "version_name": "0.6.1",
+      "content": {
+        "ko": {
+          "title": "0.6.1 · 버프 광고 스킵 및 패치노트·쿠폰 개선",
+          "body": "[버프]\n- 테스트 기간에는 버프 버튼을 누르면 광고 시청 없이 버프를 받습니다.\n\n[패치노트]\n- 날짜를 한 번만 표시하고, 그 아래에 각 패치의 버전과 제목을 한 줄로 표시합니다.\n- 같은 날 여러 번 업데이트하면 가장 최신 버전이 맨 위에 표시됩니다.\n\n[쿠폰]\n- 쿠폰 입력란을 터치했을 때 코드 입력이 시작되도록 개선했습니다."
+        },
+        "en": {
+          "title": "0.6.1 · Buff ads, patch notes and coupon input",
+          "body": "[Buffs]\n- During testing, tap the buff button to receive the buff without watching an ad.\n\n[Patch notes]\n- Updates are grouped by date, with each version and title on one line. The newest version appears first within each date.\n\n[Coupons]\n- Improved touch input in the coupon code field."
+        }
+      }
+    },
+    {
       "id": "release-060-code11",
       "kind": "patch",
       "published_on": "2026-12-09",
