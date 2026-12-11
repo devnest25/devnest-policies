@@ -2,6 +2,23 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "release-080-code14",
+      "kind": "patch",
+      "published_on": "2026-12-11",
+      "version_code": 14,
+      "version_name": "0.8.0",
+      "content": {
+        "ko": {
+          "title": "0.8.0 · 자동 저장 개선과 이동패드 위치 고정",
+          "body": "[저장 및 오류 확인]\n- 업적 플레이 시간의 소수점 처리로 자동 저장이 반복 실패할 수 있던 문제를 수정했습니다.\n- 사냥 화면의 검은 오류창을 제거했습니다. 설정 → 이용안내 → 오류확인에서 주요 오류 기록을 확인하고 복사할 수 있습니다.\n\n[조작 및 화면]\n- 설정 → 화면표시 → 몬스터 이름 아래에 이동패드 위치 고정을 추가했습니다. 켜면 왼쪽 지정 위치에서, 끄면 터치를 시작한 위치에서 조이스틱을 사용합니다.\n- 절전모드 밝기를 조절하면 선택한 밝기가 즉시 반영되도록 개선했습니다.\n\n[입력 및 안내]\n- 쿠폰 입력 중 키보드가 닫히는 문제를 줄이도록 터치 처리를 개선했습니다.\n- 채팅 시각을 시·분으로 표시하고 오래된 우물 안내를 제거했습니다.\n\n[비공개 테스트]\n- 버프 버튼을 누르면 광고 시청 없이 버프가 즉시 적용됩니다. 재화·펫 보상 광고는 기존과 동일합니다."
+        },
+        "en": {
+          "title": "0.8.0 · Autosave improvements and fixed joystick position",
+          "body": "[Saving and diagnostics]\n- Fixed a rounding issue with achievement playtime that could repeatedly interrupt autosaves. Removed the dark error panel from the hunting screen. View and copy error records under Settings → User Guide.\n\n[Controls and display]\n- Added a fixed joystick option below Monster Names in display settings. Turn it on to anchor the joystick on the left, or off to start it where you touch.\n- Power-saving brightness now updates as you move the slider.\n\n[Input and notices]\n- Improved coupon field touch handling to help keep the keyboard open. Chat timestamps now show hours and minutes. Removed obsolete well notices.\n\n[Closed test]\n- Tap the buff button to receive the buff immediately. Currency and pet rewards still require watching an ad."
+        }
+      }
+    },
+    {
       "id": "release-070-code13",
       "kind": "patch",
       "published_on": "2026-12-11",
