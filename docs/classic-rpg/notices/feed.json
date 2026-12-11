@@ -2,6 +2,23 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "release-0100-code16",
+      "kind": "patch",
+      "published_on": "2026-12-11",
+      "version_code": 16,
+      "version_name": "0.10.0",
+      "content": {
+        "ko": {
+          "title": "0.10.0 · 반월참·이기어검 추가 및 조작 개선",
+          "body": "[신규 스킬]\n- 액티브 스킬 ‘반월참’과 ‘이기어검’을 추가했습니다. 스킬창에서 습득한 뒤 슬롯에 장착해 사용할 수 있습니다.\n\n[이동패드]\n- 설정 → 화면표시에서 ‘이동패드 모드’와 ‘이동패드 항상 보이기’를 각각 설정할 수 있습니다.\n- ‘고정’과 ‘고정(전체)’에서 항상 보이기를 끄면 평소에는 패드가 숨겨지고, 이동할 때만 왼쪽에 나타납니다. ‘터치’ 모드에서는 손을 댄 위치에 패드가 나타납니다.\n\n[스킬창]\n- 액티브와 패시브 창의 크기를 통일했습니다. 액티브 스킬을 바꿔도 상세 영역과 습득·장착 버튼의 위치가 유지됩니다.\n- 패시브 → 유틸에서 재생력과 회복력의 누적 효과를 ‘재생량 X 증가’, ‘회복량 X% 증가’로 표시합니다.\n\n[전투 화면]\n- 메뉴를 열어도 자동사냥·자동공격 버튼이 각각의 ON/OFF 상태를 유지해 표시합니다.\n- FEVER 게이지가 가득 차면 버튼이 은은하게 반짝이고, FEVER를 사용하면 반짝임이 멈춥니다.\n\n[우편함]\n- 쿠폰 입력 중 입력칸과 커서를 볼 수 있도록 키보드 높이에 맞춰 우편함 배치를 조정했습니다."
+        },
+        "en": {
+          "title": "0.10.0 · Crescent Slash, Flying Sword and control updates",
+          "body": "[New skills]\n- Learn Crescent Slash and Flying Sword in the skill window, then equip them in active skill slots.\n\n[Movement pad]\n- Choose the pad mode and its visibility separately in display settings. In either fixed mode, turn off Always Show to display the pad on the left only while moving. In Touch mode, the pad appears where you touch.\n\n[Skill window]\n- Active and passive tabs now share the same window size. Switching active skills keeps the detail area and Learn and Equip buttons in place.\n- The Utility passive list now shows the cumulative regeneration amount and recovery percentage.\n\n[Combat screen]\n- Auto Hunt and Auto Attack keep their individual on/off indicators when the menu opens. The FEVER button pulses gently when ready and stops when activated.\n\n[Mailbox]\n- The coupon field adjusts to the keyboard height so you can see your entry and cursor."
+        }
+      }
+    },
+    {
       "id": "release-090-code15",
       "kind": "patch",
       "published_on": "2026-12-11",
