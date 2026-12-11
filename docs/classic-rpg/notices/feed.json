@@ -2,6 +2,23 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "release-090-code15",
+      "kind": "patch",
+      "published_on": "2026-12-11",
+      "version_code": 15,
+      "version_name": "0.9.0",
+      "content": {
+        "ko": {
+          "title": "0.9.0 · 이동패드 3모드와 쿠폰 입력 개선",
+          "body": "[조작·화면]\n- 설정 → 화면표시 → 이동패드에서 고정, 고정(전체), 터치를 선택할 수 있습니다. 고정(전체)는 패드를 왼쪽에 표시하면서 맵 어디서든 드래그해 이동하는 방식입니다.\n- 절전모드 밝기를 낮추면 시계와 획득 정보를 포함한 절전 화면 전체가 어두워집니다. 절전모드를 해제하면 원래 밝기로 돌아옵니다.\n- 하단 능력치 5개 항목의 간격을 맞췄습니다. 능력치 상세 카드의 재생·회복·흡혈률 수치에 각각의 전투 표시색을 적용했습니다.\n\n[우편함·쿠폰]\n- 쿠폰 입력 중 키보드가 닫힐 수 있던 원인 하나를 수정했습니다.\n- 최근 발송된 우편이 맨 위에 표시됩니다. 기록이 있는 우편은 도착·수령 일시를 한국시간으로 확인할 수 있습니다.\n\n[업적·메뉴]\n- 긴 진행 숫자도 게이지 폭에 영향을 주지 않도록 배치를 조정하고 보상 버튼을 줄였습니다. 전리품 수집, 펫 뽑기, 펫 합성, 상점 판매 아이콘을 변경했습니다.\n- 메뉴의 던전·결투장·월드보스·길드에는 준비 중 안내가 표시됩니다. 사냥터 이동은 상단 사냥터 이름 버튼을 이용해 주세요.\n- 공지사항과 패치노트의 본문 글자 크기를 조금 줄였습니다.\n\n[성능]\n- 사냥 중 닫힌 능력치 창을 반복 갱신하는 작업과 저장 데이터 비교 횟수를 줄였습니다."
+        },
+        "en": {
+          "title": "0.9.0 · Three joystick modes and improved coupon input",
+          "body": "[Controls and display]\n- Choose Fixed, Fixed (Full Map), or Touch in display settings. Fixed (Full Map) keeps the pad on the left and lets you start a drag anywhere on the map.\n- Power-saving brightness dims the entire power-saving screen, including the clock and rewards. Leaving this mode restores normal brightness.\n- Evened out the spacing of the five HUD stats. Regeneration, recovery and life steal values in the detail card now use their combat colors.\n\n[Mail and coupons]\n- Fixed one cause of the keyboard closing during coupon entry. Mail now appears newest first. Arrival and claim times are shown in Korean Standard Time when available.\n\n[Achievements and menus]\n- Long progress numbers no longer shorten achievement bars. Reward buttons are narrower. Updated the loot collection, pet summon, pet fusion and shop sale icons.\n- Dungeon, Arena, World Boss and Guild show a coming-soon notice. Tap the current hunting area at the top to travel.\n- Slightly reduced body text size in notices and patch notes.\n\n[Performance]\n- Reduced updates to the closed stats window and repeated save-data comparisons while hunting."
+        }
+      }
+    },
+    {
       "id": "release-080-code14",
       "kind": "patch",
       "published_on": "2026-12-11",
