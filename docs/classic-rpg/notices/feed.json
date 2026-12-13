@@ -2,6 +2,23 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "release-0110-code17",
+      "kind": "patch",
+      "published_on": "2026-12-13",
+      "version_code": 17,
+      "version_name": "0.11.0",
+      "content": {
+        "ko": {
+          "title": "0.11.0 · 설원 지역 확장 및 플레이 편의성 개선",
+          "body": "• 설원 지역에 사냥터 10곳과 몬스터 30종, 전리품 20종을 추가했습니다.\n• 사냥터를 한 번 누르면 선택하고, 같은 사냥터를 다시 누르면 이동합니다.\n• 사냥터 정보에서 몬스터와 보스의 능력치, 획득 보상, 보스 재출현 시간을 확인할 수 있습니다.\n• 일일·주간 퀘스트를 추가했습니다. 진행바에서 달성도를 확인하고 추가 보상도 받아 보세요.\n• 출석보상과 업적·퀘스트 보상 수령 알림을 추가했습니다.\n• 사냥터에 복주머니와 획득을 도와주는 까치가 등장합니다.\n• 화면 하단이나 천천히 이동하는 캐릭터를 몬스터가 제대로 추적하거나 공격하지 못하던 문제를 수정했습니다.\n• 자동사냥 시 도깨비불을 우선 공격하지 않도록 변경했습니다.\n• 이기어검의 재사용 대기시간을 60초 → 120초로 변경했습니다. 최대 레벨에서는 30초 → 60초로 변경됩니다.\n• 정기 회복 주기를 약 5초 → 약 10초로 변경했습니다. 1회 회복량은 동일합니다.\n• 정수 자동 강화 처리 속도를 개선했습니다.\n• 몬스터 체력과 획득 경험치·정수를 만·억 단위로 표시하고 전리품을 별도 줄에 표시합니다.\n• 피격과 회복 수치가 겹치지 않도록 표시 방식을 개선했습니다.\n• 설정의 화면표시에서 재생·회복·흡혈 수치를 각각 켜거나 끌 수 있습니다.\n• 수령한 우편을 개별 또는 일괄 삭제할 수 있습니다.\n• 절전모드 해제와 이동패드 조작, 게임 내 안내창을 개선했습니다.\n• 저장 데이터 복구와 계정 연결, 우편 보상 수령의 안정성을 높였습니다.\n• 채팅의 메모리 사용량을 줄이고 게임 성능을 개선했습니다."
+        },
+        "en": {
+          "title": "0.11.0 · Snowfield Expansion and Gameplay Improvements",
+          "body": "• Explore 10 new hunting grounds in the snowfields, with 30 monsters and 20 loot types.\n• Tap a hunting ground to select it, then tap it again to travel.\n• View monster and boss stats, rewards and boss respawn times in the hunting ground details.\n• Daily and weekly quests now include progress bars and bonus rewards.\n• Added attendance rewards and alerts for unclaimed achievement and quest rewards.\n• Lucky pouches now appear in hunting grounds. A magpie can help you collect them.\n• Fixed monsters failing to chase or attack players near the bottom of the screen or while players moved slowly.\n• Auto-hunt no longer prioritizes will-o’-the-wisps.\n• Increased the flying sword skill cooldown from 60 to 120 seconds and from 30 to 60 seconds at maximum level.\n• Periodic healing now triggers about every 10 seconds instead of every 5 seconds. The amount per heal is unchanged.\n• Sped up automatic essence upgrades.\n• Large monster HP, XP gain and essence gain values now use shorter notation. Loot appears on a separate line.\n• Improved the readability of damage and healing numbers.\n• Toggle regeneration, healing and life steal numbers separately in display settings.\n• Delete claimed mail individually or in bulk.\n• Improved the power-saving mode exit gesture, movement controls and in-game help.\n• Improved save recovery, account linking and mail reward reliability.\n• Reduced chat memory usage and improved performance."
+        }
+      }
+    },
+    {
       "id": "release-0100-code16",
       "kind": "patch",
       "published_on": "2026-12-11",
