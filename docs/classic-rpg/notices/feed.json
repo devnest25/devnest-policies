@@ -2,6 +2,23 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "release-0130-code19",
+      "kind": "patch",
+      "published_on": "2026-12-15",
+      "version_code": 19,
+      "version_name": "0.13.0",
+      "content": {
+        "ko": {
+          "title": "0.13.0 · 펫 소환과 장비 세공",
+          "body": "• 펫 소환·보유·합성 화면을 개편하고 태초 펫 소환을 추가했습니다.\n• 합성에 실패해도 재료와 같은 등급의 펫을 받습니다.\n• 가방에서 원하는 부위의 장비를 연속 제작할 수 있습니다.\n• 새 장비는 재련으로 옵션을 바꾸고 연마로 능력치를 높일 수 있습니다.\n• 장비 분해로 받는 영옥을 기존의 절반으로 조정했습니다.\n• 퀘스트 골드 보상이 사냥 수준에 맞춰 늘어납니다.\n• 일반 사냥과 FEVER 영역을 화면 아래쪽까지 넓혔습니다.\n• 광고 보상 지급 오류를 수정하고 저장 안정성을 높였습니다."
+        },
+        "en": {
+          "title": "0.13.0 · Pet Summons and Gear Enhancement",
+          "body": "• Redesigned pet summoning, collection and fusion screens. You can now summon Primordial pets.\n• Failed fusions now grant a pet of the same grade as the materials.\n• Choose a gear slot in your bag and craft multiple items in a row.\n• Reforge bonus stats or polish stats on newly acquired gear.\n• Dismantling gear now grants half as much Jade.\n• Quest gold now scales with your hunting progress.\n• Regular and FEVER hunts now extend farther down the screen.\n• Fixed ad reward delays and improved save reliability."
+        }
+      }
+    },
+    {
       "id": "release-0110-code17",
       "kind": "patch",
       "published_on": "2026-12-13",
