@@ -2,6 +2,23 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "release-0250-code25",
+      "kind": "patch",
+      "published_on": "2026-12-17",
+      "version_code": 25,
+      "version_name": "0.25.0",
+      "content": {
+        "ko": {
+          "title": "0.25.0 · 업적 확장과 퀘스트 화면 개선",
+          "body": "• 캐릭터 업적이 10종 160단계로 늘어났습니다.\n• 기타 업적에 펫 수집 목표를 추가했습니다. 지금까지 해금한 펫도 집계합니다.\n• 기타 업적에 장비 제작 목표를 추가했습니다. 저장된 제작 기록도 반영합니다.\n• 업적 목록에 새 아이콘을 적용하고 탭마다 최대 10개를 한 화면에 표시합니다.\n• 일일·주간 퀘스트의 골드 수령 버튼을 줄여 진행 바를 더 길게 표시합니다.\n• 기본 의뢰와 특별 의뢰에 서로 다른 두루마리 아이콘을 적용했습니다.\n• 퀘스트 추가 보상에 매화 문양의 금테를 적용했습니다.\n• 랭킹 조회 중에도 순위표를 최대 10행까지 볼 수 있습니다.\n• 사냥 정보창의 경험치 표시 단위를 통일했습니다.\n• 몬스터 처치 위치에 뜨는 정수 획득량을 줄임 없이 표시합니다.\n• 체력이 바뀐 뒤 체력 바에 남던 잔상을 없앴습니다.\n• 배우지 않은 스킬이 저장을 불러온 뒤 퀵슬롯에 표시되던 문제를 수정했습니다."
+        },
+        "en": {
+          "title": "0.25.0 · Expanded achievements and updated quests",
+          "body": "• Character achievements now include 10 goals and 160 tiers.\n• Added pet collection achievements that count pets you’ve already unlocked.\n• Added gear crafting achievements that include your saved crafting history.\n• Updated achievement icons and made up to 10 goals visible on each tab.\n• Narrower gold claim buttons leave more room for daily and weekly quest progress bars.\n• Basic and special requests now have distinct scroll icons.\n• Quest bonus rewards now have gold borders with plum blossoms.\n• Rankings can display up to 10 rows while refreshing.\n• The hunt log now uses consistent units for XP.\n• The full amount of essence gained appears where you defeat a monster.\n• Removed the trail left behind when the HP bar changes.\n• Fixed unlearned skills appearing in quick slots after loading a save."
+        }
+      }
+    },
+    {
       "id": "release-0240-code24",
       "kind": "patch",
       "published_on": "2026-12-16",
