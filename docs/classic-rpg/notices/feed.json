@@ -2,6 +2,23 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "release-0240-code24",
+      "kind": "patch",
+      "published_on": "2026-12-16",
+      "version_code": 24,
+      "version_name": "0.24.0",
+      "content": {
+        "ko": {
+          "title": "0.24.0 · 클라우드 저장 안정화 및 던전 업적 확장",
+          "body": "• Play Games 서브 슬롯을 사용하는 동안 메인 슬롯 저장을 주기적으로 재시도하도록 개선했습니다. 저장 데이터 일치와 동기화가 확인되면 메인 슬롯으로 자동 복귀합니다.\n• 클라우드 저장 복구 중에도 서브 슬롯에 최신 진행 상황을 계속 저장하도록 개선했습니다.\n• 던전 업적을 기존 6종 10단계에서 10종 20단계로 확장했습니다. 기존 달성 기록과 보상 수령 내역은 유지됩니다.\n• 기본 의뢰 완료, 특별 의뢰 완료, 사냥터 개척, 사냥 정수 획득 업적을 추가했습니다.\n• 업적 화면을 개편하고 진행 상황과 보상 수령 상태를 구분하기 쉽게 개선했습니다.\n• 이기어검 자동 사용에 필요한 최소 체력을 50~100% 범위에서 설정할 수 있도록 변경했습니다.\n• 설정, 스킬, 지원 펫의 조절바에 −/+ 버튼을 추가해 세밀하게 조절할 수 있도록 개선했습니다.\n• 아직 확인하지 않은 장비가 있으면 메뉴의 가방 항목에 알림 점이 표시됩니다.\n• 제작 화면에서 돌아왔을 때 새 장비 표시가 사라지는 문제를 수정했습니다.\n• 출석 보상, 일일·주간 퀘스트, 재화 광고에서 사냥 수준에 따라 지급되는 골드와 정수를 1만 단위로 올림해 지급합니다. 1만 미만의 보상은 기존과 동일합니다.\n• 전투, 재화, 스킬 비용, 업적 등에서 큰 숫자를 읽기 쉽도록 표기 방식을 개선했습니다.\n• 몬스터 체력과 처치 시 표시되는 경험치·정수를 1만부터 축약해 표시합니다.\n• 사냥 정보창에서 경험치와 정수 획득량을 각각 다른 줄에 표시하도록 개선했습니다.\n• 화면 가장자리에서 몬스터 처치 보상 수치가 잘리는 문제를 수정했습니다.\n• 레벨·체력 랭킹 화면을 개편하고 한 페이지에 10명씩 표시하며 내 순위를 강조했습니다.\n• 우편함 화면을 개편하고 우편 내용과 보상 수령 상태를 확인하기 쉽게 개선했습니다.\n• 출석 보상 화면의 디자인과 수령 상태 표시를 개선했습니다.\n• 사냥 화면 상단의 사냥터 이름을 읽기 쉽도록 개선했습니다."
+        },
+        "en": {
+          "title": "0.24.0 · Cloud Save Improvements and Expanded Dungeon Achievements",
+          "body": "• Play Games now periodically retries saving to the main slot while the secondary slot is in use. The game automatically switches back once the save data matches and synchronization is confirmed.\n• Your latest progress continues to be saved to the secondary slot during cloud save recovery.\n• Expanded dungeon achievements from 6 types with 10 tiers each to 10 types with 20 tiers each. Existing progress and claimed rewards are preserved.\n• Added achievements for completing basic and special requests, unlocking hunting grounds, and collecting essence from hunting.\n• Redesigned the achievements screen to make progress and reward status easier to check.\n• You can now set the minimum HP required for Flying Sword to activate automatically between 50% and 100%.\n• Added −/+ buttons to settings, skill, and support pet sliders for finer adjustments.\n• A notification dot now appears on the Bag menu when you have gear you haven't viewed yet.\n• Fixed an issue where new gear indicators disappeared after returning from the crafting screen.\n• Hunting-based gold and essence rewards from daily check-ins, daily and weekly quests, and rewarded ads are now rounded up to the nearest 10,000. Rewards below 10,000 remain unchanged.\n• Improved the readability of large numbers in combat, currencies, skill costs, and achievements.\n• Monster HP and floating XP and essence rewards are now abbreviated starting at 10,000.\n• The hunt log now displays XP and essence gains on separate lines.\n• Fixed an issue where monster defeat rewards could be cut off at the edges of the screen.\n• Redesigned the level and HP rankings to show 10 players per page and highlight your own rank.\n• Redesigned the mailbox to make messages and reward status easier to check.\n• Improved the daily check-in reward screen and claim status indicators.\n• Improved the readability of hunting ground names at the top of the screen."
+        }
+      }
+    },
+    {
       "id": "release-0230-code23",
       "kind": "patch",
       "published_on": "2026-12-16",
