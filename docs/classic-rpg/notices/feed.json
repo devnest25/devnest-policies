@@ -2,6 +2,23 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "release-0220-code22",
+      "kind": "patch",
+      "published_on": "2026-12-16",
+      "version_code": 22,
+      "version_name": "0.22.0",
+      "content": {
+        "ko": {
+          "title": "0.22.0 · 공통 UI 정비와 Play Games 저장 개선",
+          "body": "• Play Games에서 수동 저장한 직후 백업이 확인되지 않으면 잠시 후 자동으로 다시 확인합니다.\n• 저장 진행 상황을 ‘저장 중...’, ‘서버 동기화 중...’, ‘서버 동기화 대기’로 구분해 표시합니다.\n• 새 백업을 확인하는 동안에도 마지막으로 확인한 클라우드 정보와 백업 시각을 볼 수 있습니다.\n• Play Games에서 플레이어 정보를 일시적으로 불러오지 못하면 자동으로 다시 시도합니다.\n• 서버 응답이 오지 않을 때 저장 버튼이 계속 비활성화되던 문제를 수정했습니다.\n• 동기화가 오래 걸릴 때 중단된 자동 복구를 이어갈 수 있도록 개선했습니다.\n• 계정을 바꾼 뒤 진행 상황을 복구할 때 기존 기기 백업이 다른 계정의 데이터로 덮어쓰일 수 있던 문제를 수정했습니다.\n• 가방, 장비, 상점, 캐릭터 정보 등 여러 창의 테두리와 버튼 디자인을 통일했습니다.\n• 펫 창의 소환·보유·합성 탭과 무료·광고 소환 버튼을 구분하기 쉽게 바꿨습니다.\n• 상점에서 전리품을 판매하면 판매한 수량과 받은 골드를 알려 줍니다.\n• 캐릭터 이름을 변경할 때 저장 버튼을 눌러도 반응하지 않던 문제를 수정했습니다.\n• 작은 화면에서 능력치 설명이 길어지면 선택한 항목이 일부 가려지던 문제를 수정했습니다."
+        },
+        "en": {
+          "title": "0.22.0 · Interface and Play Games Save Improvements",
+          "body": "• If Play Games can’t confirm a manual save right away, the game checks again automatically.\n• The save window now shows whether the game is saving, syncing with the server, or waiting to sync.\n• While a new backup is being checked, you can still see the details and time of the last confirmed backup.\n• The game now retries automatically if Play Games temporarily can’t load your player information.\n• Fixed an issue that could leave the Save button disabled when the server didn’t respond.\n• The game can now resume an interrupted recovery when cloud sync takes longer than usual.\n• Fixed an issue where restoring progress after switching accounts could overwrite a local backup with data from another account.\n• Updated window borders and buttons for a consistent look across the inventory, equipment, shop, character screen and more.\n• Made it easier to tell the Summon, Collection and Fusion tabs apart in the Pet window and to distinguish free summons from ad summons.\n• After selling loot, you’ll see how many items you sold and how much gold you received.\n• Fixed an issue where tapping Save when renaming a character could have no effect.\n• Fixed an issue where a long stat description could hide part of the selected stat on smaller screens."
+        }
+      }
+    },
+    {
       "id": "release-0210-code21",
       "kind": "patch",
       "published_on": "2026-12-15",
