@@ -1,15 +1,10 @@
 # Classic RPG 운영 데이터
 
-공지 원본은 notices/feed.json, 설치 가능 버전 원본은 ../updates/latest.json이다. Slime Miner와 별도 경로이며 Classic RPG는 현재 별도 세대 접두어를 사용하지 않는다.
+공지와 패치노트는 공개가 승인된 원고만 저장소 루트의 `source/classic-rpg/notices.json`에 누적한다. 초안과 비공개 정보는 넣지 않는다. 앱 저장소의 `tools/notice_pages.gd`에 이 저장소의 절대 경로를 전달하여 생성하고 `--check`로 검증한다. 자세한 절차는 Classic RPG의 `docs/production/NOTICES_UPDATES_OPERATIONS.md`를 따른다.
 
-최초 공지는 승인 원고가 없어 빈 목록이다. 테스트 예시·미출시 패치노트는 게시하지 않는다.
-공지는 schema_version 1, items 최대100개, 전체256KiB. id 고유·kind notice/patch·published_on 유효한 YYYY-MM-DD·content.ko/en의 title/body 최소 한 언어. patch는 version_code/version_name 필수다.
-업데이트는 schema_version 1, latest_version_code/latest_version_name, 전체4KiB다.
+- `notices.json`은 공지 전용이며 `patches/<게임 언어>/recent.json`은 최근 패치 최대 10건이다.
+- 이전 기록은 같은 언어 폴더의 `<연월>-<SHA-256>.json`에서 읽는다. 게시된 파일은 이전 캐시가 참조하므로 유지한다.
+- `feed.json`은 기존 앱용 통합 응답이다. 처음 전환할 때 기존 19건을 유지한다. 이후 공지와 최신 패치를 192KiB, 100건 이내에서 생성한다.
+- `../updates/latest.json`은 별도 승인 후 수정한다. 원고 생성으로 자동 갱신하지 않는다.
 
-운영 절차의 단일 원본은 Classic RPG 저장소의 docs/production/NOTICES_UPDATES_OPERATIONS.md다.
-실제 AAB 버전 확인 → 스토어 노트·인게임 패치 초안 → 원고 승인 → 대상 사용자의 Play 설치 가능 확인 → JSON 검증·PR·병합 → Pages 배포 → 익명 HTTPS200·본문·제품 파서 확인 순서다.
-latest는 설치 가능 확인 뒤, 패치노트는 원고 승인과 배포 확인 뒤 게시한다. 잘못된 게시는 마지막 정상 JSON으로 PR 복원한다.
-
-공개 URL:
-- https://devnest25.github.io/devnest-policies/classic-rpg/notices/feed.json
-- https://devnest25.github.io/devnest-policies/classic-rpg/updates/latest.json
+게시 전 승인과 설치 가능 여부를 확인하고 생성물과 원본을 같은 PR로 검토한다. 병합 및 Pages 배포 후 익명 HTTPS 200, 원문, 제품 파서를 확인한다. 오류 시 직전 정상 원본과 해당 응답을 함께 복원한다.
