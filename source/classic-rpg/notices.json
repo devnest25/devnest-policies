@@ -2,6 +2,55 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "release-0300-code30",
+      "kind": "patch",
+      "published_on": "2026-12-19",
+      "version_code": 30,
+      "version_name": "0.30.0",
+      "content": {
+        "ko": {
+          "title": "0.30.0 · 특별상점 구매 오류 수정",
+          "body": "• 특별상점에서 구매를 누르면 결제창 대신 ‘구매 확인 필요’ 안내가 뜨던 문제를 수정했습니다.\n• 몬스터 27종이 이동하거나 공격할 때 몸통이 좌우로 튀는 현상을 줄였습니다."
+        },
+        "en": {
+          "title": "0.30.0 · Special Shop purchase fix",
+          "body": "• Fixed an issue where tapping Buy in the Special Shop showed a verification message instead of opening checkout.\n• Reduced sideways jitter during movement and attacks for 27 monster types."
+        },
+        "zh_Hant": {
+          "title": "0.30.0 · 修正特別商店購買問題",
+          "body": "• 修正點選特別商店的購買按鈕後，顯示驗證提示而未開啟付款視窗的問題。\n• 減少 27 種怪物移動或攻擊時身體左右晃動的情形。"
+        },
+        "ja": {
+          "title": "0.30.0 · 特別ショップの購入不具合修正",
+          "body": "• 特別ショップで購入を押すと決済画面が開かず、確認メッセージが表示される不具合を修正しました。\n• モンスター27種の移動時や攻撃時に体が左右にぶれる現象を軽減しました。"
+        },
+        "th": {
+          "title": "0.30.0 · แก้ไขปัญหาการซื้อในร้านค้าพิเศษ",
+          "body": "• แก้ปัญหาที่กดซื้อในร้านค้าพิเศษแล้วมีข้อความให้ตรวจสอบแทนการเปิดหน้าชำระเงิน\n• ลดอาการตัวกระตุกไปมาด้านข้างของมอนสเตอร์ 27 ชนิดขณะเคลื่อนที่หรือโจมตี"
+        },
+        "id": {
+          "title": "0.30.0 · Perbaikan pembelian di Toko Spesial",
+          "body": "• Memperbaiki masalah saat tombol Beli di Toko Spesial menampilkan pesan verifikasi alih-alih membuka layar pembayaran.\n• Mengurangi getaran tubuh ke samping pada 27 jenis monster saat bergerak atau menyerang."
+        },
+        "pt_BR": {
+          "title": "0.30.0 · Correção de compras na Loja Especial",
+          "body": "• Corrigimos um erro que exibia um aviso de verificação em vez de abrir a tela de pagamento ao tocar em Comprar na Loja Especial.\n• Reduzimos a oscilação lateral de 27 tipos de monstros ao andar ou atacar."
+        },
+        "es": {
+          "title": "0.30.0 · Corrección de compras en la tienda especial",
+          "body": "• Corregimos un error que mostraba un aviso de verificación en lugar de abrir la pantalla de pago al pulsar Comprar en la tienda especial.\n• Redujimos las sacudidas laterales de 27 tipos de monstruos al moverse o atacar."
+        },
+        "vi": {
+          "title": "0.30.0 · Sửa lỗi mua hàng trong Cửa hàng đặc biệt",
+          "body": "• Sửa lỗi khi nhấn Mua trong Cửa hàng đặc biệt, thông báo xác minh hiện ra thay vì màn hình thanh toán.\n• Giảm hiện tượng thân của 27 loại quái vật giật sang hai bên khi di chuyển hoặc tấn công."
+        },
+        "de": {
+          "title": "0.30.0 · Kaufproblem im Spezialshop behoben",
+          "body": "• Beim Tippen auf „Kaufen“ im Spezialshop erschien ein Prüfhinweis statt des Zahlungsfensters. Dieser Fehler wurde behoben.\n• Bei 27 Monsterarten ruckelt der Körper beim Laufen oder Angreifen weniger zur Seite."
+        }
+      }
+    },
+    {
       "id": "release-0290-code29",
       "kind": "patch",
       "published_on": "2026-12-18",
