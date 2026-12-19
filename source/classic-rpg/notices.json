@@ -2,6 +2,55 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "release-0310-code31",
+      "kind": "patch",
+      "published_on": "2026-12-19",
+      "version_code": 31,
+      "version_name": "0.31.0",
+      "content": {
+        "ko": {
+          "title": "0.31.0 · 펫과 특별상점 개선",
+          "body": "• 전투 펫 24종의 움직임과 펫 합성 화면을 개선했습니다.\n• 보스 공격 효과가 캐릭터와 펫을 가리지 않도록 표시 순서를 조정했습니다.\n• 특별상점에서 Google Play 지역 가격과 상품 보유 여부를 확인할 수 있습니다."
+        },
+        "en": {
+          "title": "0.31.0 · Pet and Special Shop updates",
+          "body": "• Improved movement for 24 battle pets and updated the pet fusion screen.\n• Boss attack effects now appear behind characters and pets.\n• The Special Shop now shows local Google Play prices and which items you own."
+        },
+        "zh_Hant": {
+          "title": "0.31.0 · 寵物與特別商店更新",
+          "body": "• 改善 24 種戰鬥寵物的動作與寵物合成介面。\n• 首領攻擊特效現在會顯示在角色與寵物後方。\n• 特別商店現在會顯示 Google Play 當地價格及商品持有狀態。"
+        },
+        "ja": {
+          "title": "0.31.0 · ペットと特別ショップの改善",
+          "body": "• 戦闘ペット24種の動きとペット合成画面を改善しました。\n• ボスの攻撃エフェクトをキャラクターとペットの背面に表示するようにしました。\n• 特別ショップでGoogle Playの現地価格と商品の所持状況を確認できます。"
+        },
+        "th": {
+          "title": "0.31.0 · อัปเดตสัตว์เลี้ยงและร้านค้าพิเศษ",
+          "body": "• ปรับปรุงการเคลื่อนไหวของสัตว์เลี้ยงต่อสู้ 24 ชนิดและหน้าจอผสมสัตว์เลี้ยง\n• เอฟเฟกต์โจมตีของบอสจะแสดงด้านหลังตัวละครและสัตว์เลี้ยง\n• ร้านค้าพิเศษแสดงราคา Google Play ในพื้นที่และรายการที่คุณมีแล้ว"
+        },
+        "id": {
+          "title": "0.31.0 · Pembaruan hewan peliharaan dan Toko Spesial",
+          "body": "• Memperbaiki gerakan 24 jenis hewan tempur dan tampilan penggabungan hewan peliharaan.\n• Efek serangan bos kini tampil di belakang karakter dan hewan peliharaan.\n• Toko Spesial kini menampilkan harga lokal Google Play dan barang yang sudah dimiliki."
+        },
+        "pt_BR": {
+          "title": "0.31.0 · Melhorias nos pets e na Loja Especial",
+          "body": "• Melhoramos os movimentos de 24 pets de combate e a tela de fusão de pets.\n• Os efeitos de ataque dos chefes agora aparecem atrás dos personagens e dos pets.\n• A Loja Especial mostra os preços locais do Google Play e os itens que você já tem."
+        },
+        "es": {
+          "title": "0.31.0 · Mejoras en las mascotas y la tienda especial",
+          "body": "• Mejoramos los movimientos de 24 mascotas de combate y la pantalla de fusión.\n• Los efectos de ataque de los jefes ahora aparecen detrás de los personajes y las mascotas.\n• La tienda especial muestra los precios locales de Google Play y los artículos que ya tienes."
+        },
+        "vi": {
+          "title": "0.31.0 · Cải tiến thú cưng và Cửa hàng đặc biệt",
+          "body": "• Cải thiện chuyển động của 24 loại thú cưng chiến đấu và giao diện hợp nhất thú cưng.\n• Hiệu ứng tấn công của trùm nay hiển thị phía sau nhân vật và thú cưng.\n• Cửa hàng đặc biệt hiển thị giá Google Play tại địa phương và các vật phẩm bạn đã sở hữu."
+        },
+        "de": {
+          "title": "0.31.0 · Verbesserungen bei Begleitern und im Spezialshop",
+          "body": "• Die Bewegungen von 24 Kampfbegleitern und die Ansicht zur Fusion wurden verbessert.\n• Angriffseffekte von Bossen erscheinen jetzt hinter Figuren und Begleitern.\n• Der Spezialshop zeigt lokale Google Play-Preise und bereits gekaufte Artikel an."
+        }
+      }
+    },
+    {
       "id": "release-0300-code30",
       "kind": "patch",
       "published_on": "2026-12-19",
