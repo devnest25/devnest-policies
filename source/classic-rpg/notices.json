@@ -2,6 +2,55 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "release-0330-code33",
+      "kind": "patch",
+      "published_on": "2026-12-21",
+      "version_code": 33,
+      "version_name": "0.33.0",
+      "content": {
+        "ko": {
+          "title": "0.33.0 · 스킬 퀵슬롯과 클라우드 저장 개선",
+          "body": "• 스킬 퀵슬롯을 4칸씩 두 페이지로 확장했습니다. 두 페이지 모두 스킬 자동 사용을 지원합니다.\n• 자동사냥 중에도 클라우드 저장을 불러올 수 있습니다. 복원 시 대기 중 얻은 보상은 합산되지 않습니다.\n• 기기 진행이 덮어써지거나 자동 백업이 멈추는 문제를 수정했습니다.\n• 일반 사냥터를 바꾸거나 퀘스트로 이동할 때 붓결이 화면을 덮는 전환 효과를 추가했습니다.\n• 지원형 펫의 일반 회복 효과에서 빛과 고리를 더 은은하게 조정했습니다.\n• 프리미엄 이용자의 채팅 이름 앞에 금빛 매화가 표시됩니다.\n• 앱 아이콘과 첫 로딩 화면에 달빛 아래 무사의 모습을 담았습니다.\n• 언어 변경 확인창이 새로 선택한 언어로 표시됩니다.\n• 절전 모드 화면에서 긴 제목이 잘리지 않도록 조정했습니다.\n• 장비 접두사와 호리병, 특별상점 안내의 영어 표기를 개선했습니다.\n• 특별상점에서 Google Play가 제공하는 현지 통화로 상품 가격을 표시합니다.\n• 설정의 ‘오류확인’에서 긴 진단 내용을 여러 부분으로 나눠 복사할 수 있습니다."
+        },
+        "en": {
+          "title": "0.33.0 · Skill slots and cloud saves",
+          "body": "• Skill slots now span two pages of four. Auto-use works on both pages.\n• You can load a cloud save while auto-hunting. Restoring it won’t carry over rewards earned while waiting.\n• Fixed issues that could overwrite local progress or stop automatic backups.\n• A brushstroke effect now plays when you switch hunting grounds or travel through a quest.\n• The glow and ring from a support pet’s regular heal are now softer.\n• A golden plum blossom appears before Premium players’ names in chat.\n• The app icon and opening loading screen now feature a warrior in the moonlight.\n• The language change prompt now uses the language you selected.\n• Long titles now fit on the power-saving screen.\n• Improved English text for equipment prefixes, gourds and the Special Shop.\n• The Special Shop now shows prices in the local currency provided by Google Play.\n• You can now copy long diagnostic reports in parts from the error check screen in Settings."
+        },
+        "zh_Hant": {
+          "title": "0.33.0 · 技能快捷欄與雲端存檔改善",
+          "body": "• 技能快捷欄擴充為兩頁，每頁四格。兩頁的技能都能自動施放。\n• 自動狩獵時也能讀取雲端存檔。還原後不會保留等待期間獲得的獎勵。\n• 修正裝置進度可能遭覆蓋或自動備份停止的問題。\n• 切換一般狩獵場或透過任務移動時，新增筆刷掃過畫面的轉場效果。\n• 調柔了輔助型寵物一般治療時的光芒與光環。\n• 尊榮玩家的聊天名稱前會顯示金色梅花。\n• 應用程式圖示與啟動載入畫面換上了月光下的武者。\n• 變更語言的確認視窗會以新選擇的語言顯示。\n• 調整了省電模式畫面，避免較長的標題被截斷。\n• 改善了裝備前綴、葫蘆與特別商店說明的英文顯示。\n• 特別商店會以 Google Play 提供的當地貨幣顯示商品價格。\n• 在設定的錯誤檢查畫面中，現在可以分段複製較長的診斷內容。"
+        },
+        "ja": {
+          "title": "0.33.0 · スキルスロットとクラウドセーブの改善",
+          "body": "• スキルスロットが各4枠の2ページに増えました。両ページで自動使用が有効です。\n• 自動狩り中でもクラウドセーブを読み込めます。復元すると、待機中に得た報酬は引き継がれません。\n• 端末の進行状況が上書きされたり、自動バックアップが停止したりする問題を修正しました。\n• 通常の狩り場の切り替えやクエストでの移動時に、筆で画面を払うような演出を追加しました。\n• 支援型ペットの通常回復時の光とリングを控えめにしました。\n• プレミアム会員のチャット名の前に金色の梅の花が表示されます。\n• アプリアイコンと起動時のロード画面を月明かりに照らされた武人の姿に変更しました。\n• 言語変更の確認画面が新しく選んだ言語で表示されます。\n• 省電力モードの画面で長いタイトルが切れないようにしました。\n• 装備の接頭辞、ひょうたん、特別ショップの案内の英語表記を改善しました。\n• 特別ショップの価格を Google Play が提供する現地通貨で表示します。\n• 設定のエラー確認画面で、長い診断情報を分けてコピーできるようになりました。"
+        },
+        "th": {
+          "title": "0.33.0 · ปรับปรุงช่องสกิลและเซฟบนคลาวด์",
+          "body": "• เพิ่มช่องสกิลเป็น 2 หน้า หน้าละ 4 ช่อง ใช้สกิลอัตโนมัติได้ทั้งสองหน้า\n• โหลดเซฟบนคลาวด์ได้ขณะล่าอัตโนมัติ เมื่อกู้คืนเซฟ รางวัลที่ได้รับระหว่างรอจะไม่ถูกนำมารวมด้วย\n• แก้ปัญหาความคืบหน้าในเครื่องถูกเขียนทับและการสำรองข้อมูลอัตโนมัติหยุดทำงาน\n• เพิ่มเอฟเฟกต์ปาดพู่กันเมื่อเปลี่ยนพื้นที่ล่าทั่วไปหรือเดินทางผ่านเควสต์\n• ปรับแสงและวงแหวนตอนสัตว์เลี้ยงสายสนับสนุนฮีลปกติให้ดูนุ่มนวลขึ้น\n• เพิ่มดอกเหมยสีทองหน้าชื่อผู้เล่นพรีเมียมในแชต\n• เปลี่ยนไอคอนแอปและหน้าจอโหลดเริ่มต้นเป็นภาพนักรบใต้แสงจันทร์\n• หน้าต่างยืนยันการเปลี่ยนภาษาแสดงเป็นภาษาที่เลือกใหม่\n• ปรับหน้าจอประหยัดพลังงานไม่ให้ชื่อเรื่องยาวถูกตัด\n• ปรับปรุงข้อความภาษาอังกฤษของคำนำหน้าชื่ออุปกรณ์ น้ำเต้า และร้านค้าพิเศษ\n• ร้านค้าพิเศษแสดงราคาสินค้าเป็นสกุลเงินท้องถิ่นตามข้อมูลจาก Google Play\n• คุณสามารถคัดลอกข้อมูลวินิจฉัยที่ยาวทีละส่วนได้ในหน้าตรวจสอบข้อผิดพลาดในการตั้งค่า"
+        },
+        "id": {
+          "title": "0.33.0 · Slot skill dan penyimpanan cloud",
+          "body": "• Kini tersedia dua halaman dengan empat slot skill per halaman. Penggunaan otomatis berlaku di kedua halaman.\n• Data cloud bisa dimuat saat berburu otomatis. Hadiah yang diperoleh saat menunggu tidak ikut dipulihkan.\n• Memperbaiki masalah yang bisa menimpa progres lokal atau menghentikan pencadangan otomatis.\n• Efek sapuan kuas kini muncul saat berpindah area berburu biasa atau melakukan perjalanan lewat misi.\n• Cahaya dan lingkaran efek pemulihan biasa dari pet pendukung kini lebih lembut.\n• Bunga plum emas muncul di depan nama pemain Premium dalam obrolan.\n• Ikon aplikasi dan layar pemuatan awal kini menampilkan pendekar di bawah sinar bulan.\n• Konfirmasi perubahan bahasa kini tampil dalam bahasa yang baru dipilih.\n• Judul panjang di layar hemat daya tidak lagi terpotong.\n• Teks bahasa Inggris untuk awalan nama perlengkapan, labu dan panduan Toko Khusus telah diperbaiki.\n• Toko Khusus menampilkan harga dalam mata uang lokal sesuai data Google Play.\n• Laporan diagnostik yang panjang kini dapat disalin per bagian dari layar pemeriksaan kesalahan di Pengaturan."
+        },
+        "pt_BR": {
+          "title": "0.33.0 · Espaços de habilidades e dados na nuvem",
+          "body": "• Agora há duas páginas com quatro espaços de habilidades cada. O uso automático funciona nas duas.\n• Você pode carregar dados da nuvem durante a caça automática. A restauração não mantém as recompensas obtidas durante a espera.\n• Corrigimos falhas que podiam sobrescrever o progresso local ou interromper o backup automático.\n• Adicionamos uma transição com pinceladas ao mudar de área de caça comum ou viajar por uma missão.\n• Suavizamos o brilho e o anel da cura normal dos pets de suporte.\n• Uma flor de ameixeira dourada aparece antes do nome de jogadores Premium no chat.\n• O ícone do app e a tela de carregamento inicial agora mostram um guerreiro à luz da lua.\n• A confirmação da troca de idioma aparece no idioma que você acabou de escolher.\n• Títulos longos não ficam mais cortados na tela de economia de energia.\n• Melhoramos os textos em inglês dos prefixos de equipamentos, das cabaças e da Loja Especial.\n• A Loja Especial mostra os preços na moeda local informada pelo Google Play.\n• Agora você pode copiar relatórios de diagnóstico longos em partes na tela de verificação de erros das Configurações."
+        },
+        "es": {
+          "title": "0.33.0 · Atajos de habilidades y guardado en la nube",
+          "body": "• Ahora hay dos páginas con cuatro atajos de habilidades cada una. El uso automático funciona en ambas.\n• Puedes cargar una partida en la nube durante la caza automática. Al restaurarla, no se conservan las recompensas obtenidas durante la espera.\n• Corregimos errores que podían sobrescribir el progreso local o detener las copias automáticas.\n• Se ha añadido una transición con pinceladas al cambiar de zona de caza normal o viajar mediante una misión.\n• Se han suavizado el brillo y el anillo de la curación normal de las mascotas de apoyo.\n• Una flor dorada de ciruelo aparece delante del nombre de los jugadores Premium en el chat.\n• El icono de la aplicación y la pantalla de carga inicial muestran a un guerrero bajo la luz de la luna.\n• La confirmación del cambio de idioma se muestra en el idioma recién elegido.\n• Los títulos largos ya no se cortan en la pantalla de ahorro de energía.\n• Se han mejorado los textos en inglés de los prefijos del equipo, las calabazas y la tienda especial.\n• La tienda especial muestra los precios en la moneda local indicada por Google Play.\n• Ahora puedes copiar informes de diagnóstico largos por partes desde la pantalla de comprobación de errores de Ajustes."
+        },
+        "vi": {
+          "title": "0.33.0 · Ô kỹ năng và dữ liệu đám mây",
+          "body": "• Nay có hai trang kỹ năng, mỗi trang bốn ô. Tính năng tự động dùng kỹ năng hoạt động trên cả hai trang.\n• Bạn có thể tải bản lưu đám mây khi đang tự động săn. Khi khôi phục, phần thưởng nhận trong lúc chờ sẽ không được giữ lại.\n• Đã sửa lỗi có thể khiến tiến trình trên thiết bị bị ghi đè hoặc quá trình sao lưu tự động bị dừng.\n• Thêm hiệu ứng chuyển cảnh bằng nét cọ khi đổi bãi săn thường hoặc di chuyển qua nhiệm vụ.\n• Làm dịu hiệu ứng ánh sáng và vòng tròn khi thú cưng hỗ trợ hồi máu thông thường.\n• Một bông mai vàng xuất hiện trước tên người chơi Premium trong khung trò chuyện.\n• Biểu tượng ứng dụng và màn hình tải ban đầu nay có hình võ sĩ dưới ánh trăng.\n• Hộp thoại xác nhận đổi ngôn ngữ hiển thị bằng ngôn ngữ vừa chọn.\n• Điều chỉnh màn hình tiết kiệm pin để tiêu đề dài không bị cắt.\n• Cải thiện phần tiếng Anh cho tiền tố trang bị, hồ lô và hướng dẫn trong cửa hàng đặc biệt.\n• Cửa hàng đặc biệt hiển thị giá bằng nội tệ theo thông tin từ Google Play.\n• Bạn có thể sao chép từng phần của báo cáo chẩn đoán dài trong mục kiểm tra lỗi ở phần Cài đặt."
+        },
+        "de": {
+          "title": "0.33.0 · Fertigkeitsplätze und Cloud-Speicherstände",
+          "body": "• Es gibt jetzt zwei Seiten mit je vier Fertigkeitsplätzen. Die automatische Nutzung gilt für beide Seiten.\n• Du kannst während der automatischen Jagd einen Cloud-Spielstand laden. Beim Wiederherstellen gehen Belohnungen aus der Wartezeit verloren.\n• Fehler behoben, die den lokalen Fortschritt überschreiben oder automatische Backups stoppen konnten.\n• Beim Wechsel zwischen normalen Jagdgebieten und beim Reisen über Quests erscheint ein Pinselstrich als Übergang.\n• Das Leuchten und der Ring bei der normalen Heilung durch unterstützende Begleiter sind jetzt dezenter.\n• Im Chat erscheint vor dem Namen von Premium-Spielern eine goldene Pflaumenblüte.\n• Das App-Symbol und der erste Ladebildschirm zeigen jetzt einen Krieger im Mondlicht.\n• Die Bestätigung des Sprachwechsels erscheint in der neu gewählten Sprache.\n• Lange Titel werden im Energiesparmodus nicht mehr abgeschnitten.\n• Die englischen Texte für Ausrüstungspräfixe, Kürbisflaschen und den Spezialladen wurden verbessert.\n• Der Spezialladen zeigt Preise in der von Google Play angegebenen Landeswährung an.\n• Unter Einstellungen kannst du bei der Fehlerprüfung lange Diagnoseberichte jetzt abschnittsweise kopieren."
+        }
+      }
+    },
+    {
       "id": "release-0310-code31",
       "kind": "patch",
       "published_on": "2026-12-19",
