@@ -2,6 +2,55 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "release-0340-code34",
+      "kind": "patch",
+      "published_on": "2026-12-22",
+      "version_code": 34,
+      "version_name": "0.34.0",
+      "content": {
+        "ko": {
+          "title": "0.34.0 · 신규 액티브 스킬 5종",
+          "body": "• 액티브 스킬 5종을 추가해 총 11종 중 8개를 장착할 수 있습니다.\n• 피버 도깨비불 등급에 따라 무료 강화 횟수가 1배, 2배, 5배로 늘어납니다.\n• 장비 8칸을 전설 이상으로 채우면 흡혈률이 1%p, 모두 신화면 3%p 오릅니다.\n• Play Games에서 기기와 클라우드의 진행 상황과 저장 시각을 비교할 수 있습니다.\n• 신화 장비를 제작하면 전용 연출과 효과음이 나오고 신화 결과가 먼저 선택됩니다.\n• 저장본을 직접 교체하기 전에 어느 쪽 진행을 남길지 다시 확인할 수 있습니다."
+        },
+        "en": {
+          "title": "0.34.0 · 5 new active skills",
+          "body": "• Added 5 active skills. You can now equip 8 of the 11 skills.\n• FEVER Wisps grant 1×, 2× or 5× as many free upgrades based on their grade.\n• Fill all 8 slots with Legendary or better gear for +1 percentage point of life steal, or all Mythic for +3 points.\n• Compare device and cloud progress and save times in Play Games.\n• Crafting Mythic gear now plays special effects and a sound. Mythic results are selected first.\n• Before replacing a save manually, you can confirm which progress to keep."
+        },
+        "zh_Hant": {
+          "title": "0.34.0 · 新增 5 種主動技能",
+          "body": "• 新增 5 種主動技能，現在可從 11 種中裝備 8 種。\n• FEVER 鬼火會依等級提供 1 倍、2 倍或 5 倍的免費強化次數。\n• 8 個欄位皆裝備傳說以上裝備時，吸血率提升 1 個百分點，全部為神話時提升 3 個百分點。\n• 可在 Play Games 比較裝置與雲端的進度及儲存時間。\n• 製作出神話裝備時會播放專屬特效與音效，並優先選取神話裝備。\n• 手動覆蓋存檔前，可再次確認要保留哪一份進度。"
+        },
+        "ja": {
+          "title": "0.34.0 · アクティブスキル5種追加",
+          "body": "• アクティブスキルを5種追加し、全11種から8種を装備できるようになりました。\n• FEVERの鬼火の等級に応じて、無料強化の回数が1倍、2倍、5倍になります。\n• 全8枠に伝説以上の装備をそろえると吸血率が1ポイント、すべて神話なら3ポイント上がります。\n• Play Gamesで端末とクラウドの進行状況と保存日時を比較できます。\n• 神話装備の製作時に専用の演出と効果音が流れ、神話装備が優先して選択されます。\n• 手動でセーブデータを上書きする前に、どちらの進行状況を残すか確認できます。"
+        },
+        "th": {
+          "title": "0.34.0 · เพิ่มสกิลใช้งาน 5 สกิล",
+          "body": "• เพิ่มสกิลใช้งาน 5 สกิล ตอนนี้เลือกติดตั้งได้ 8 จาก 11 สกิล\n• ระดับของไฟวิญญาณในช่วง FEVER กำหนดจำนวนครั้งที่เสริมพลังฟรีเป็น 1, 2 หรือ 5 เท่า\n• ใส่อุปกรณ์ระดับตำนานขึ้นไปครบ 8 ช่องเพื่อเพิ่มอัตราดูดเลือด 1 จุดเปอร์เซ็นต์ หรือ 3 จุดเปอร์เซ็นต์หากเป็นระดับเทพนิยายทั้งหมด\n• เปรียบเทียบความคืบหน้าและเวลาบันทึกในเครื่องกับคลาวด์ได้ใน Play Games\n• การสร้างอุปกรณ์ระดับเทพนิยายจะมีภาพและเสียงพิเศษ และผลลัพธ์ระดับนี้จะถูกเลือกก่อน\n• ยืนยันความคืบหน้าที่ต้องการเก็บไว้ได้ก่อนบันทึกทับด้วยตนเอง"
+        },
+        "id": {
+          "title": "0.34.0 · 5 skill aktif baru",
+          "body": "• Ditambahkan 5 skill aktif. Kini kamu bisa memasang 8 dari 11 skill.\n• Jumlah peningkatan gratis dari api roh saat FEVER menjadi 1×, 2×, atau 5× sesuai tingkatnya.\n• Isi 8 slot dengan perlengkapan Legendaris atau lebih tinggi untuk menambah 1 poin persentase curi darah, atau 3 poin jika semuanya Mitis.\n• Bandingkan progres dan waktu penyimpanan di perangkat dan cloud lewat Play Games.\n• Pembuatan perlengkapan Mitis kini punya efek visual dan suara khusus. Hasil Mitis dipilih lebih dulu.\n• Sebelum menimpa data secara manual, kamu bisa memastikan progres mana yang ingin disimpan."
+        },
+        "pt_BR": {
+          "title": "0.34.0 · 5 novas habilidades ativas",
+          "body": "• Adicionamos 5 habilidades ativas. Agora você pode equipar 8 das 11 habilidades.\n• O grau do fogo-fátuo no FEVER define o multiplicador de melhorias grátis em 1×, 2× ou 5×.\n• Use itens lendários ou superiores nos 8 espaços para ganhar 1 ponto percentual de roubo de vida, ou 3 pontos se todos forem míticos.\n• Compare o progresso e os horários de salvamento do dispositivo e da nuvem no Play Games.\n• Criar equipamentos míticos agora ativa efeitos visuais e sonoros exclusivos. Os itens míticos são selecionados primeiro.\n• Ao substituir um salvamento manualmente, você pode confirmar qual progresso manter."
+        },
+        "es": {
+          "title": "0.34.0 · 5 nuevas habilidades activas",
+          "body": "• Añadimos 5 habilidades activas. Ahora puedes equipar 8 de las 11 habilidades.\n• El rango del fuego fatuo en FEVER determina el multiplicador de mejoras gratis de 1×, 2× o 5×.\n• Equipa objetos legendarios o superiores en las 8 ranuras para ganar 1 punto porcentual de robo de vida, o 3 si todos son míticos.\n• Compara el progreso y las horas de guardado del dispositivo y de la nube en Play Games.\n• Al fabricar equipo mítico verás y oirás efectos especiales. Los objetos míticos se seleccionan primero.\n• Antes de sobrescribir una partida manualmente, puedes confirmar qué progreso conservar."
+        },
+        "vi": {
+          "title": "0.34.0 · 5 kỹ năng chủ động mới",
+          "body": "• Thêm 5 kỹ năng chủ động. Bạn có thể trang bị 8 trong số 11 kỹ năng.\n• Số lần cường hóa miễn phí từ lửa ma trong FEVER được nhân 1, 2 hoặc 5 tùy theo phẩm cấp.\n• Trang bị đủ 8 ô từ bậc Huyền thoại trở lên để tăng 1 điểm phần trăm hút máu, hoặc 3 điểm nếu tất cả đều ở bậc Thần thoại.\n• So sánh tiến độ và thời gian lưu trên thiết bị và đám mây trong Play Games.\n• Khi chế tạo được trang bị Thần thoại, bạn sẽ thấy hiệu ứng và nghe âm thanh riêng. Trang bị Thần thoại được chọn trước.\n• Bạn có thể xác nhận tiến độ muốn giữ trước khi ghi đè bản lưu thủ công."
+        },
+        "de": {
+          "title": "0.34.0 · 5 neue aktive Fähigkeiten",
+          "body": "• 5 neue aktive Fähigkeiten sind verfügbar. Du kannst jetzt 8 von 11 ausrüsten.\n• Je nach Rang gewähren Irrlichter im FEVER-Modus 1×, 2× oder 5× so viele kostenlose Verbesserungen.\n• Legendäre oder bessere Ausrüstung in allen 8 Plätzen erhöht den Lebensraub um 1 Prozentpunkt, ein komplett mythisches Set um 3.\n• Vergleiche Spielfortschritt und Speicherzeiten auf deinem Gerät und in der Cloud in Play Games.\n• Beim Herstellen mythischer Ausrüstung gibt es eigene Bild- und Toneffekte. Mythische Gegenstände werden zuerst ausgewählt.\n• Vor dem manuellen Überschreiben kannst du bestätigen, welchen Spielstand du behalten möchtest."
+        }
+      }
+    },
+    {
       "id": "release-0330-code33",
       "kind": "patch",
       "published_on": "2026-12-21",
