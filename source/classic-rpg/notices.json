@@ -2,6 +2,55 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "release-0380-code38",
+      "kind": "patch",
+      "published_on": "2026-12-24",
+      "version_code": 38,
+      "version_name": "0.38.0",
+      "content": {
+        "ko": {
+          "title": "0.38.0 · 초심자 길잡이와 캐릭터 동작 개선",
+          "body": "• 신규 캐릭터를 위한 8단계 초심자 길잡이를 추가했습니다.\n• 신규 캐릭터의 시작 재화와 기본 체력을 조정했습니다.\n• 캐릭터의 좌우 이동 동작을 개선했습니다.\n• 스킬별 특성에 맞게 시전 동작을 개선했습니다.\n• 사냥 화면의 체력바 디자인과 체력 증감 효과를 개선했습니다.\n• 첫 번째 사냥터의 지역명을 산림으로 통일했습니다.\n• 클라우드 저장 안내 문구를 간소화하고 저장 중 중복 입력을 방지했습니다.\n• 채팅과 캐릭터 이름에 금칙어 필터를 적용했습니다."
+        },
+        "en": {
+          "title": "0.38.0 · New tutorial and updated animations",
+          "body": "• Added an 8-step tutorial for new characters.\n• Adjusted starting currencies and base HP for new characters.\n• Improved character animations when moving left and right.\n• Updated casting animations to better match each skill.\n• Redesigned the HP bar on the hunting screen and improved the effects for HP gains and losses.\n• The first hunting area is now consistently called Forest.\n• Simplified cloud save messages and blocked repeated inputs while saving.\n• Added a word filter for chat and character names."
+        },
+        "zh_Hant": {
+          "title": "0.38.0 · 新手教學與角色動作改善",
+          "body": "• 新增新角色專用的 8 步驟新手教學。\n• 調整新角色的初始貨幣與基礎生命值。\n• 改善角色向左、向右移動時的動作。\n• 依照各技能的特色調整施放動作。\n• 改善狩獵畫面的生命條設計與生命值增減特效。\n• 第一個狩獵區的地區名稱統一為「森林 (Forest)」。\n• 簡化雲端存檔提示，並防止存檔時重複操作。\n• 聊天與角色名稱新增禁用詞過濾功能。"
+        },
+        "ja": {
+          "title": "0.38.0 · 初心者向けガイドとモーションの改善",
+          "body": "• 新規キャラクター向けに全8ステップの初心者ガイドを追加しました。\n• 新規キャラクターの初期所持通貨と基本HPを調整しました。\n• キャラクターの左右への移動モーションを改善しました。\n• 各スキルの特徴に合わせて発動モーションを調整しました。\n• 狩り画面のHPバーのデザインとHP増減時の演出を改善しました。\n• 最初の狩り場のエリア名を「森林 (Forest)」に統一しました。\n• クラウド保存の案内を簡潔にし、保存中の重複操作を防ぐようにしました。\n• チャットとキャラクター名に禁止ワードフィルターを追加しました。"
+        },
+        "th": {
+          "title": "0.38.0 · บทสอนสำหรับผู้เล่นใหม่และการปรับท่าทางตัวละคร",
+          "body": "• เพิ่มคู่มือสำหรับผู้เริ่มต้น 8 ขั้นตอนให้ตัวละครใหม่\n• ปรับจำนวนเงินเริ่มต้นและพลังชีวิตพื้นฐานของตัวละครใหม่\n• ปรับท่าทางของตัวละครเมื่อเคลื่อนที่ไปทางซ้ายและขวา\n• ปรับท่าทางการใช้สกิลให้เข้ากับลักษณะของแต่ละสกิล\n• ปรับรูปแบบแถบพลังชีวิตและเอฟเฟกต์เมื่อพลังชีวิตเพิ่มหรือลดในหน้าจอล่า\n• เปลี่ยนชื่อพื้นที่ล่าแห่งแรกให้เป็น “ป่า (Forest)” เหมือนกันทุกจุด\n• ปรับข้อความเกี่ยวกับการบันทึกบนคลาวด์ให้กระชับและป้องกันการกดซ้ำขณะบันทึก\n• เพิ่มตัวกรองคำต้องห้ามในแชตและชื่อตัวละคร"
+        },
+        "id": {
+          "title": "0.38.0 · Tutorial baru dan penyempurnaan animasi",
+          "body": "• Menambahkan panduan pemula 8 langkah untuk karakter baru.\n• Menyesuaikan jumlah mata uang awal dan HP dasar karakter baru.\n• Memperhalus animasi karakter saat bergerak ke kiri dan kanan.\n• Menyesuaikan animasi penggunaan skill dengan ciri khas tiap skill.\n• Memperbarui desain bilah HP dan efek saat HP bertambah atau berkurang di layar berburu.\n• Menyeragamkan nama area berburu pertama menjadi Hutan (Forest).\n• Menyederhanakan pesan penyimpanan cloud dan mencegah input berulang saat menyimpan.\n• Menambahkan filter kata terlarang untuk obrolan dan nama karakter."
+        },
+        "pt_BR": {
+          "title": "0.38.0 · Novo tutorial e melhorias nas animações",
+          "body": "• Adicionamos um guia de 8 etapas para novos personagens.\n• Ajustamos as quantidades iniciais de moedas e o HP básico dos novos personagens.\n• Melhoramos as animações de movimento para a esquerda e para a direita.\n• Adaptamos as animações de ativação às características de cada habilidade.\n• Melhoramos o visual da barra de HP e os efeitos de ganho e perda de HP na tela de caça.\n• Padronizamos o nome da primeira área de caça como Floresta (Forest).\n• Simplificamos as mensagens de salvamento na nuvem e bloqueamos comandos repetidos ao salvar.\n• Adicionamos um filtro de palavras proibidas ao chat e aos nomes dos personagens."
+        },
+        "es": {
+          "title": "0.38.0 · Nuevo tutorial y mejoras en las animaciones",
+          "body": "• Añadimos una guía de 8 pasos para personajes nuevos.\n• Ajustamos las cantidades iniciales de monedas y los puntos de vida básicos de los personajes nuevos.\n• Mejoramos las animaciones de movimiento hacia la izquierda y la derecha.\n• Adaptamos las animaciones de activación a las características de cada habilidad.\n• Mejoramos el diseño de la barra de vida y los efectos de ganancia y pérdida de vida en la pantalla de caza.\n• Unificamos el nombre de la primera zona de caza como Bosque (Forest).\n• Simplificamos los mensajes de guardado en la nube y bloqueamos las pulsaciones repetidas al guardar.\n• Añadimos un filtro de palabras prohibidas al chat y a los nombres de los personajes."
+        },
+        "vi": {
+          "title": "0.38.0 · Hướng dẫn mới và cải tiến hoạt ảnh",
+          "body": "• Thêm hướng dẫn 8 bước dành cho nhân vật mới.\n• Điều chỉnh lượng tiền tệ ban đầu và HP cơ bản của nhân vật mới.\n• Cải thiện hoạt ảnh khi nhân vật di chuyển sang trái và phải.\n• Điều chỉnh hoạt ảnh thi triển cho phù hợp với đặc điểm của từng kỹ năng.\n• Cải thiện thiết kế thanh HP và hiệu ứng tăng, giảm HP trên màn hình săn quái.\n• Thống nhất tên khu vực săn quái đầu tiên là Rừng (Forest).\n• Rút gọn thông báo lưu trên đám mây và ngăn thao tác lặp lại trong khi lưu.\n• Thêm bộ lọc từ cấm cho trò chuyện và tên nhân vật."
+        },
+        "de": {
+          "title": "0.38.0 · Neues Tutorial und verbesserte Animationen",
+          "body": "• Ein Einsteigerleitfaden mit 8 Schritten führt neue Charaktere ins Spiel ein.\n• Die Startbeträge der Spielwährungen und die Basis-LP neuer Charaktere wurden angepasst.\n• Die Bewegungsanimationen nach links und rechts wurden verbessert.\n• Die Animationen beim Einsatz von Fertigkeiten passen jetzt besser zur jeweiligen Fertigkeit.\n• Die LP-Leiste und die Effekte bei LP-Gewinn und -Verlust auf dem Jagdbildschirm wurden überarbeitet.\n• Das erste Jagdgebiet heißt jetzt einheitlich „Wald (Forest)“.\n• Die Hinweise zum Speichern in der Cloud wurden vereinfacht. Mehrfache Eingaben während des Speicherns werden blockiert.\n• Ein Filter für unzulässige Wörter prüft Chatnachrichten und Charakternamen."
+        }
+      }
+    },
+    {
       "id": "release-0370-code37",
       "kind": "patch",
       "published_on": "2026-12-23",
