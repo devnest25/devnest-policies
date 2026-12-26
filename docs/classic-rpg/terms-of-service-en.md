@@ -5,13 +5,9 @@ lang: en
 ---
 # Classic RPG Terms of Service
 
-Published December 26, 2026 · Applies to new players upon first acceptance
+Effective December 26, 2026 · These terms apply when you accept them.
 
 [한국어](terms-of-service.html) · [Privacy Policy](privacy-policy-en.html)
-
-## About this revision
-
-We have updated the terms to describe saves, authentication, purchases, subscriptions, ads, public names, chat, moderation, the end of testing and deletion. For existing players, material or unfavorable changes take effect on January 25, 2027, following the notice period in the [previous Korean terms](https://github.com/devnest25/devnest-policies/blob/5ea8043975cff5583aac1fd4553b7f9bc612554a/docs/classic-rpg/terms-of-service.md). Previously announced test conditions, facts about features already provided and statutory rights continue to apply during the notice period. Contact us about any concerns or stop using the service if you disagree.
 
 ## 1. Service and provider
 
