@@ -18,5 +18,11 @@ lang: ko
 - [개인정보처리방침 — 한국어](slime-miner/privacy-policy.html)
 - [Privacy Policy — English](slime-miner/privacy-policy-en.html)
 
+## DevNest Automation
+
+- [서비스 소개](automation/)
+- [개인정보처리방침](automation/privacy-policy.html)
+- [이용약관](automation/terms-of-service.html)
+
 운영자 / Operator: DevNest  
 문의 / Contact: [devnest25@gmail.com](mailto:devnest25@gmail.com)
