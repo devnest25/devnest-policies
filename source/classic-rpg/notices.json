@@ -2,6 +2,55 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "release-0410-code41",
+      "kind": "patch",
+      "published_on": "2026-12-28",
+      "version_code": 41,
+      "version_name": "0.41.0",
+      "content": {
+        "ko": {
+          "title": "0.41.0 · 월드보스 접속 오류 수정",
+          "body": "• 월드보스가 ‘준비 중’에서 멈추는 오류를 수정했습니다.\n• 계정 삭제 화면에서 본인 인증이 시작되지 않던 오류를 수정했습니다.\n• 채팅 계정 전환과 보상형 광고의 기록 저장을 개선했습니다.\n• 포효의 충격파가 적에게 닿을 때 피해를 입히도록 변경했습니다.\n• 이기어검이 새 대상을 처음 관통하고 연속 공격 시 적의 바깥쪽으로 선회하도록 조정했습니다.\n• 질풍검무의 칼끝 궤적을 제거했습니다."
+        },
+        "en": {
+          "title": "0.41.0 · World Boss access fix",
+          "body": "• Fixed the World Boss screen getting stuck on “Coming soon”.\n• Fixed an issue that prevented verification from starting on the account deletion screen.\n• Improved chat account switching and saving rewarded ad records.\n• Roar now deals damage when its shockwave reaches the enemy.\n• Blade now pierces each new target on the first hit and circles around it between strikes.\n• Removed the sword tip trail from Flurry."
+        },
+        "zh_Hant": {
+          "title": "0.41.0 · 修正世界首領進入問題",
+          "body": "• 修正世界首領畫面卡在準備中的問題。\n• 修正刪除帳號畫面無法啟動身分驗證的問題。\n• 改善聊天帳號切換及獎勵廣告紀錄的儲存。\n• 咆哮現在會在衝擊波抵達敵人時造成傷害。\n• 御劍首次命中新目標時會貫穿敵人，連續攻擊時會繞到敵人外側。\n• 移除疾風劍舞的劍尖軌跡。"
+        },
+        "ja": {
+          "title": "0.41.0 · 世界ボスの入場不具合を修正",
+          "body": "• 世界ボスの画面が準備中のまま進まない不具合を修正しました。\n• アカウント削除画面で本人確認が始まらない不具合を修正しました。\n• チャットのアカウント切り替えとリワード広告の記録保存を改善しました。\n• 咆哮の衝撃波が敵に届いた時点でダメージが発生するようになりました。\n• 御剣が新しい標的への初撃で敵を貫通し、連続攻撃時に敵の外側を回り込むようにしました。\n• 疾風剣舞の剣先の軌跡を削除しました。"
+        },
+        "th": {
+          "title": "0.41.0 · แก้ไขการเข้าบอสโลก",
+          "body": "• แก้ไขปัญหาหน้าบอสโลกค้างที่สถานะกำลังเตรียม\n• แก้ไขปัญหาที่เริ่มยืนยันตัวตนในหน้าลบบัญชีไม่ได้\n• ปรับปรุงการสลับบัญชีแชตและการบันทึกข้อมูลโฆษณารับรางวัล\n• Roar จะสร้างความเสียหายเมื่อคลื่นกระแทกถึงศัตรู\n• Blade จะแทงทะลุเป้าหมายใหม่ในครั้งแรกและวนรอบตัวศัตรูเมื่อโจมตีต่อเนื่อง\n• นำเอฟเฟกต์รอยปลายดาบของ Flurry ออก"
+        },
+        "id": {
+          "title": "0.41.0 · Perbaikan akses Bos Dunia",
+          "body": "• Memperbaiki layar Bos Dunia yang macet saat persiapan.\n• Memperbaiki masalah yang menghambat verifikasi identitas di layar penghapusan akun.\n• Meningkatkan pergantian akun obrolan dan penyimpanan riwayat iklan berhadiah.\n• Roar kini memberikan kerusakan saat gelombang kejut mencapai musuh.\n• Blade menembus target baru pada serangan pertama dan mengitari musuh di antara serangan beruntun.\n• Menghapus jejak ujung pedang pada Flurry."
+        },
+        "pt_BR": {
+          "title": "0.41.0 · Correção de acesso ao Chefe global",
+          "body": "• Corrigimos o travamento na tela de preparação do Chefe global.\n• Corrigimos uma falha que impedia a verificação de identidade na tela de exclusão de conta.\n• Melhoramos a troca de conta no chat e o registro de anúncios com recompensa.\n• Roar agora causa dano quando a onda de choque alcança o inimigo.\n• Blade atravessa cada novo alvo no primeiro golpe e contorna o inimigo entre os ataques.\n• Removemos o rastro da ponta da espada em Flurry."
+        },
+        "es": {
+          "title": "0.41.0 · Corrección del acceso al Jefe mundial",
+          "body": "• Corregimos un bloqueo en la pantalla de preparación del Jefe mundial.\n• Corregimos un error que impedía iniciar la verificación de identidad en la pantalla de eliminación de cuenta.\n• Mejoramos el cambio de cuenta en el chat y el registro de anuncios con recompensa.\n• Roar ahora inflige daño cuando la onda de choque alcanza al enemigo.\n• Blade atraviesa a cada nuevo objetivo en el primer golpe y rodea al enemigo entre ataques sucesivos.\n• Eliminamos la estela de la punta de la espada en Flurry."
+        },
+        "vi": {
+          "title": "0.41.0 · Sửa lỗi vào Boss thế giới",
+          "body": "• Sửa lỗi màn hình Boss thế giới bị kẹt ở trạng thái chuẩn bị.\n• Sửa lỗi không thể bắt đầu xác minh danh tính trên màn hình xóa tài khoản.\n• Cải thiện việc chuyển tài khoản trò chuyện và lưu lịch sử quảng cáo nhận thưởng.\n• Roar giờ gây sát thương khi sóng xung kích chạm vào kẻ địch.\n• Blade xuyên qua mục tiêu mới ở đòn đầu và vòng ra ngoài kẻ địch giữa các đòn liên tiếp.\n• Bỏ hiệu ứng vệt sáng ở mũi kiếm của Flurry."
+        },
+        "de": {
+          "title": "0.41.0 · Zugang zum Weltboss korrigiert",
+          "body": "• Der Weltboss-Bildschirm bleibt nicht mehr bei der Vorbereitung hängen.\n• Ein Fehler verhinderte den Start der Identitätsprüfung beim Löschen des Kontos. Dieser wurde behoben.\n• Kontowechsel im Chat und Speicherung von Werbebelohnungen verbessert.\n• Roar verursacht jetzt Schaden, sobald die Schockwelle den Gegner erreicht.\n• Blade durchdringt jedes neue Ziel beim ersten Treffer und umkreist den Gegner zwischen Folgeangriffen.\n• Die Spur der Schwertspitze bei Flurry wurde entfernt."
+        }
+      }
+    },
+    {
       "id": "release-0400-code40",
       "kind": "patch",
       "published_on": "2026-12-28",
