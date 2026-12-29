@@ -3,6 +3,23 @@
   "data_generation": "production-1",
   "items": [
     {
+      "id": "prod1-patch-241-code43",
+      "kind": "patch",
+      "published_on": "2026-12-28",
+      "version_code": 43,
+      "version_name": "2.4.1",
+      "content": {
+        "ko": {
+          "title": "2.4.1 업데이트",
+          "body": "- 유물 뽑기에서 보유 티켓과 에테르, 1회와 10+1회에 필요한 비용을 한눈에 확인할 수 있습니다.\n- 등급별 구분선을 추가해 유물 목록을 읽기 쉽게 바꿨습니다.\n- 상자를 열면 빛이 퍼지고 획득한 유물이 차례로 나타납니다. 10+1회 보너스 유물은 마지막에 두 칸 크기로 표시됩니다."
+        },
+        "en": {
+          "title": "Update 2.4.1",
+          "body": "- See your ticket and Ether balances alongside the costs for single and 10+1 draws.\n- Rarity dividers make the relic collection easier to browse.\n- A burst of light reveals your relics one by one. The bonus relic in a 10+1 draw now appears on a double-width card at the end."
+        }
+      }
+    },
+    {
       "id": "prod1-patch-240-code42",
       "kind": "patch",
       "published_on": "2026-12-28",
