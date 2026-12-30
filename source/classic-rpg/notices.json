@@ -2,6 +2,55 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "release-0440-code44",
+      "kind": "patch",
+      "published_on": "2026-12-31",
+      "version_code": 44,
+      "version_name": "0.44.0",
+      "content": {
+        "ko": {
+          "title": "0.44.0 · 게임즈 로그인과 캐릭터 백업",
+          "body": "• 게임을 시작할 때마다 Google Play 게임즈 로그인이 필요합니다. 플레이 중에는 로그인 창이 자동으로 뜨지 않습니다.\n• 등록된 이름이 없는 캐릭터에는 ‘검객’ 뒤에 무작위 숫자 여섯 자리를 붙인 이름이 주어집니다.\n• 캐릭터를 만들거나 이름을 바꾸면 바로 클라우드 저장을 시도합니다.\n• 이름 변경 결과를 받지 못하면 앱 복귀 시 같은 계정에서 서버의 이름을 다시 확인합니다.\n• 산적 고개 미니맵을 접을 수 있습니다.\n• 산적 고개의 배경과 출입구 위치를 조정했습니다.\n• 약초꾼은 대상 최대 체력의 30%를 한 번에 최대 100만까지 회복시킵니다.\n• 산적 두목의 체력이 5,000만, 기본 공격력이 72,000으로 올랐습니다. 광폭화하면 기본 공격과 강공격의 위력이 50% 증가합니다.\n• 적이 하나면 그림자베기로 좌우를 번갈아 공격합니다."
+        },
+        "en": {
+          "title": "0.44.0 · Play Games sign-in and character backups",
+          "body": "• Google Play Games sign-in is required at each launch. Sign-in prompts won’t pop up automatically during play.\n• Characters without a registered name get “검객” followed by six random digits.\n• Creating or renaming a character now triggers a cloud save attempt right away.\n• If a rename is unconfirmed, returning to the app checks the server name for the same account.\n• You can collapse the Bandit Pass minimap.\n• Adjusted the scenery and entrances in Bandit Pass.\n• The Herbalist restores 30% of the target’s max HP, up to 1 million per heal.\n• The Bandit Chief now has 50 million HP and 72,000 basic attack power. Enrage raises basic and heavy attack power by 50%.\n• Shadow Cut alternates sides against a single enemy."
+        },
+        "zh_Hant": {
+          "title": "0.44.0 · Play 遊戲登入與角色備份",
+          "body": "• 每次啟動遊戲都需登入 Google Play 遊戲。遊玩期間不會自動彈出登入視窗。\n• 尚未登記名稱的角色會獲得由「검객」加上六位隨機數字組成的名稱。\n• 建立角色或更名後，會立即嘗試儲存至雲端。\n• 若更名結果未確認，返回遊戲時會重新查詢同一帳號在伺服器上的名稱。\n• 山賊關的小地圖可收合。\n• 調整了山賊關的背景與出入口位置。\n• 藥草師每次恢復目標最大生命值的 30%，上限為 100 萬。\n• 山賊首領的生命值提高至 5,000 萬，普通攻擊力提高至 72,000。狂暴時普通攻擊與重擊的威力提高 50%。\n• 只剩一名敵人時，影斬會左右交替攻擊。"
+        },
+        "ja": {
+          "title": "0.44.0 · Play ゲームへのログインとキャラクターのバックアップ",
+          "body": "• 起動時に毎回 Google Play ゲームへのログインが必要です。プレイ中にログイン画面が自動で開くことはありません。\n• 名前が未登録のキャラクターには「검객」にランダムな6桁の数字を加えた名前が付きます。\n• キャラクターの作成や改名の直後にクラウドへの保存を試みます。\n• 改名の結果が不明な場合、アプリに戻ると同じアカウントの名前をサーバーで再確認します。\n• 山賊峠のミニマップを折りたためるようになりました。\n• 山賊峠の背景と出入口の位置を調整しました。\n• 薬草師は対象の最大HPの30%を1回につき最大100万まで回復します。\n• 山賊の頭領のHPが5,000万、通常攻撃力が72,000に上昇しました。狂暴化すると通常攻撃と強攻撃の威力が50%上がります。\n• 敵が1体のとき、影斬りで左右交互に攻撃します。"
+        },
+        "th": {
+          "title": "0.44.0 · การลงชื่อเข้าใช้ Play Games และการสำรองข้อมูลตัวละคร",
+          "body": "• ต้องลงชื่อเข้าใช้ Google Play Games ทุกครั้งที่เปิดเกม หน้าลงชื่อเข้าใช้จะไม่ปรากฏเองระหว่างเล่น\n• ตัวละครที่ยังไม่ได้ลงทะเบียนชื่อจะได้ชื่อ “검객” ตามด้วยตัวเลขสุ่ม 6 หลัก\n• เมื่อสร้างหรือเปลี่ยนชื่อตัวละคร เกมจะพยายามบันทึกข้อมูลบนคลาวด์ทันที\n• หากยังไม่ทราบผลการเปลี่ยนชื่อ เกมจะตรวจสอบชื่อในเซิร์ฟเวอร์ของบัญชีเดิมอีกครั้งเมื่อกลับเข้าแอป\n• พับแผนที่ย่อในด่านโจรภูเขาได้แล้ว\n• ปรับฉากและตำแหน่งทางเข้าออกในด่านโจรภูเขา\n• หมอยาฟื้นฟู 30% ของ HP สูงสุดของเป้าหมาย สูงสุดครั้งละ 1 ล้าน\n• หัวหน้าโจรมี HP 50 ล้านและพลังโจมตีปกติ 72,000 เมื่อคลั่ง พลังโจมตีปกติและโจมตีหนักจะเพิ่มขึ้น 50%\n• เมื่อมีศัตรูตัวเดียว สกิลฟันเงาจะโจมตีสลับซ้ายขวา"
+        },
+        "id": {
+          "title": "0.44.0 · Login Play Games dan pencadangan karakter",
+          "body": "• Login Google Play Games diperlukan setiap kali game dibuka. Permintaan login tidak muncul otomatis saat bermain.\n• Karakter tanpa nama terdaftar mendapat nama “검객” diikuti enam angka acak.\n• Game langsung mencoba menyimpan ke cloud saat karakter dibuat atau namanya diubah.\n• Jika perubahan nama belum terkonfirmasi, game akan memeriksa nama akun yang sama di server saat Anda kembali ke aplikasi.\n• Peta mini Celah Bandit bisa dilipat.\n• Latar dan letak pintu masuk serta keluar Celah Bandit telah disesuaikan.\n• Ahli Herbal memulihkan 30% HP maksimum target, hingga 1 juta per pemulihan.\n• Kepala Bandit kini memiliki 50 juta HP dan kekuatan serangan dasar 72.000. Saat mengamuk, kekuatan serangan dasar dan berat naik 50%.\n• Tebasan Bayangan menyerang bergantian dari kiri dan kanan saat hanya ada satu musuh."
+        },
+        "pt_BR": {
+          "title": "0.44.0 · Login no Play Games e backup de personagens",
+          "body": "• É preciso entrar no Google Play Games a cada inicialização. A tela de login não abre automaticamente durante a partida.\n• Personagens sem nome registrado recebem “검객” seguido de seis dígitos aleatórios.\n• O jogo tenta salvar na nuvem assim que você cria ou renomeia um personagem.\n• Se a troca de nome ficar sem confirmação, o jogo consulta o nome da mesma conta no servidor ao voltar ao app.\n• Você pode recolher o minimapa da Passagem dos Bandidos.\n• Ajustamos o cenário e as entradas e saídas da Passagem dos Bandidos.\n• O herbalista recupera 30% do HP máximo do alvo, até 1 milhão por cura.\n• O chefe dos bandidos passou a ter 50 milhões de HP e 72.000 de poder de ataque básico. Em fúria, o poder dos ataques básicos e pesados aumenta em 50%.\n• Contra um único inimigo, o Corte Sombrio alterna os ataques entre os dois lados."
+        },
+        "es": {
+          "title": "0.44.0 · Acceso a Play Juegos y copias de personajes",
+          "body": "• Debes iniciar sesión en Google Play Juegos cada vez que abres el juego. La ventana de acceso no se abre sola mientras juegas.\n• Los personajes sin nombre registrado reciben «검객» seguido de seis dígitos aleatorios.\n• El juego intenta guardar en la nube en cuanto creas un personaje o le cambias el nombre.\n• Si el cambio de nombre sigue sin confirmarse, al volver a la aplicación se consulta el nombre de la misma cuenta en el servidor.\n• Puedes plegar el minimapa del Paso de los Bandidos.\n• Hemos ajustado el paisaje y las entradas y salidas del Paso de los Bandidos.\n• El herbolario restaura un 30 % de la vida máxima del objetivo, hasta un millón por cura.\n• El jefe de los bandidos tiene 50 millones de vida y 72 000 de potencia de ataque básico. Al enfurecerse, la potencia de los ataques básicos y fuertes sube un 50 %.\n• Contra un solo enemigo, Corte Sombrío alterna los ataques por ambos lados."
+        },
+        "vi": {
+          "title": "0.44.0 · Đăng nhập Play Games và sao lưu nhân vật",
+          "body": "• Bạn cần đăng nhập Google Play Games mỗi lần mở trò chơi. Cửa sổ đăng nhập không tự bật lên khi đang chơi.\n• Nhân vật chưa đăng ký tên sẽ nhận tên “검객” kèm sáu chữ số ngẫu nhiên.\n• Trò chơi sẽ thử lưu lên đám mây ngay khi bạn tạo hoặc đổi tên nhân vật.\n• Nếu chưa xác nhận được kết quả đổi tên, trò chơi sẽ kiểm tra lại tên trên máy chủ của cùng tài khoản khi bạn quay lại ứng dụng.\n• Bạn có thể thu gọn bản đồ nhỏ ở Đèo Sơn Tặc.\n• Đã điều chỉnh cảnh nền và vị trí các lối ra vào ở Đèo Sơn Tặc.\n• Thầy thuốc hồi 30% HP tối đa của mục tiêu, tối đa 1 triệu mỗi lần.\n• Thủ lĩnh sơn tặc có 50 triệu HP và lực đánh thường là 72.000. Khi cuồng nộ, sức mạnh đòn đánh thường và đòn đánh mạnh tăng 50%.\n• Khi chỉ có một kẻ địch, Trảm Ảnh sẽ tấn công luân phiên từ hai bên."
+        },
+        "de": {
+          "title": "0.44.0 · Play Games-Anmeldung und Charaktersicherung",
+          "body": "• Bei jedem Spielstart ist eine Anmeldung bei Google Play Games erforderlich. Während des Spiels öffnet sich kein Anmeldefenster von selbst.\n• Charaktere ohne registrierten Namen erhalten „검객“ mit sechs zufälligen Ziffern.\n• Nach dem Erstellen oder Umbenennen eines Charakters versucht das Spiel sofort, in der Cloud zu speichern.\n• Wenn die Umbenennung unbestätigt bleibt, wird bei der Rückkehr zur App der Name desselben Kontos auf dem Server geprüft.\n• Die Minikarte am Banditenpass lässt sich einklappen.\n• Die Kulissen und Zugänge am Banditenpass wurden angepasst.\n• Der Kräuterkundige heilt 30 % der maximalen LP des Ziels, bis zu 1 Million pro Heilung.\n• Der Banditenanführer hat jetzt 50 Millionen LP und 72.000 Basisangriffskraft. Im Wutzustand sind seine normalen und schweren Angriffe 50 % stärker.\n• Gegen einen einzelnen Gegner wechselt der Schattenschnitt bei jedem Treffer die Seite."
+        }
+      }
+    },
+    {
       "id": "release-0430-code43",
       "kind": "patch",
       "published_on": "2026-12-30",
