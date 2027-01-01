@@ -3,6 +3,25 @@
   "data_generation": "production-1",
   "items": [
     {
+      "id": "prod1-new-year-20270101-ether1000",
+      "starts_at": "2027-01-01T04:02:07Z",
+      "expires_at": "2027-01-31T15:00:00Z",
+      "content": {
+        "ko": {
+          "title": "🎉 2027년 새해 복 많이 받으세요!",
+          "body": "슬라임 마이너와 함께해 주시는 모든 광부님께 감사드립니다!\n\n2027년 새해에는 반짝이는 광물처럼 빛나는 행운과 행복이 가득하시길 바랍니다.\n\n새해를 기념하여 작은 선물을 준비했어요.\n올해도 귀여운 슬라임들과 함께 즐거운 채굴을 이어가 주세요!\n\n새해 복 많이 받으세요! 💚"
+        },
+        "en": {
+          "title": "🎉 Happy New Year, Miners! Welcome to 2027!",
+          "body": "Thank you to every miner who’s joined us in Slime Miner!\n\nMay 2027 bring you good fortune and happiness that shine as brightly as the gems you uncover.\n\nWe’ve prepared a little gift to celebrate the new year.\nHere’s to another year of happy mining with your adorable slimes!\n\nHappy New Year! 💚"
+        }
+      },
+      "reward": {
+        "currency": "ether",
+        "amount": "1000"
+      }
+    },
+    {
       "id": "prod1-launch-gift-20261108-ether1000",
       "starts_at": "2026-11-08T12:22:45Z",
       "expires_at": "2026-12-31T15:00:00Z",
