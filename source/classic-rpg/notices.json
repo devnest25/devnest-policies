@@ -2,6 +2,55 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "release-0460-code46",
+      "kind": "patch",
+      "published_on": "2027-01-02",
+      "version_code": 46,
+      "version_name": "0.46.0",
+      "content": {
+        "ko": {
+          "title": "0.46.0 · 산적 고개 광고 입장과 펫 다시 소환",
+          "body": "• 산적 고개 재입장 대기 중 광고를 보고 바로 입장할 수 있습니다.\n• 무료·광고 펫 소환 결과에서 같은 방식으로 다시 소환할 수 있습니다.\n• 월드보스 기록 검증 시 스킬 적중 시각 차이로 정상 기록이 제외되는 문제를 개선했습니다.\n• 다른 창을 눌렀을 때 뒤에 가려진 채팅창이 반응하던 문제를 수정했습니다.\n• 설정에서 자동 업데이트 확인 결과를 이어서 볼 수 있습니다."
+        },
+        "en": {
+          "title": "0.46.0 · Bandit Pass and repeat pet summons",
+          "body": "• Watch an ad to skip the Bandit Pass cooldown.\n• Repeat a free or ad-based pet summon from the results screen.\n• Improved World Boss scoring so differences in skill hit timing no longer disqualify runs.\n• Fixed taps reaching chat behind other windows.\n• You can now see the result of an ongoing update check in Settings."
+        },
+        "zh_Hant": {
+          "title": "0.46.0 · 山賊關卡與再次召喚寵物",
+          "body": "• 觀看廣告即可略過山賊關卡的再次入場等待時間。\n• 免費或觀看廣告召喚寵物後，可在結果畫面以相同方式再次召喚。\n• 改善世界首領計分機制，技能命中時間差不再導致紀錄被排除。\n• 修正點擊其他視窗時會觸發後方聊天室的問題。\n• 可在設定中查看自動檢查更新的結果。"
+        },
+        "ja": {
+          "title": "0.46.0 · 山賊の峠とペットの再召喚",
+          "body": "• 広告を見ると山賊の峠の再入場待ち時間をスキップできます。\n• 無料または広告視聴でペットを召喚した後、結果画面から同じ方法で再召喚できます。\n• ワールドボスでスキルの命中時刻のずれにより記録が除外される問題を改善しました。\n• 別のウィンドウをタップすると背後のチャットが反応する問題を修正しました。\n• 設定から自動更新チェックの結果を確認できます。"
+        },
+        "th": {
+          "title": "0.46.0 · ช่องเขาโจรและการเรียกสัตว์เลี้ยงซ้ำ",
+          "body": "• ดูโฆษณาเพื่อข้ามเวลารอเข้าช่องเขาโจรอีกครั้ง\n• เรียกสัตว์เลี้ยงซ้ำจากหน้าผลลัพธ์ได้ด้วยวิธีเดิม ทั้งแบบฟรีและดูโฆษณา\n• ปรับการนับคะแนนบอสโลกเพื่อไม่ให้ตัดคะแนนเพราะเวลาที่สกิลโจมตีโดนคลาดเคลื่อน\n• แก้ปัญหาแชตด้านหลังตอบสนองเมื่อแตะหน้าต่างอื่น\n• ดูผลการตรวจหาอัปเดตอัตโนมัติได้ในการตั้งค่า"
+        },
+        "id": {
+          "title": "0.46.0 · Celah Bandit dan pemanggilan ulang",
+          "body": "• Tonton iklan untuk melewati waktu tunggu masuk kembali ke Celah Bandit.\n• Ulangi pemanggilan hewan gratis atau lewat iklan dari layar hasil.\n• Selisih waktu serangan skill tidak lagi menggugurkan skor Bos Dunia.\n• Memperbaiki ketukan yang masuk ke obrolan di balik jendela lain.\n• Lihat hasil pemeriksaan pembaruan otomatis di Pengaturan."
+        },
+        "pt_BR": {
+          "title": "0.46.0 · Passo dos Bandidos e novas invocações",
+          "body": "• Assista a um anúncio para pular a espera no Passo dos Bandidos.\n• Repita a invocação gratuita ou por anúncio na tela de resultados.\n• Diferenças no tempo de acerto das habilidades não invalidam mais a pontuação do Chefe Mundial.\n• Corrigimos toques que ativavam o chat atrás de outras janelas.\n• Veja nas configurações o resultado da busca automática por atualizações."
+        },
+        "es": {
+          "title": "0.46.0 · Paso de los Bandidos y nuevas invocaciones",
+          "body": "• Mira un anuncio para saltarte la espera del Paso de los Bandidos.\n• Repite la invocación de mascotas gratis o con anuncio desde los resultados.\n• Las diferencias en el momento de impacto de las habilidades ya no invalidan la puntuación del jefe mundial.\n• Se han corregido los toques que activaban el chat detrás de otras ventanas.\n• Consulta en Ajustes el resultado de la búsqueda automática de actualizaciones."
+        },
+        "vi": {
+          "title": "0.46.0 · Đèo Sơn Tặc và triệu hồi lại thú cưng",
+          "body": "• Xem quảng cáo để bỏ qua thời gian chờ vào lại Đèo Sơn Tặc.\n• Triệu hồi lại thú cưng miễn phí hoặc qua quảng cáo ngay trên màn hình kết quả.\n• Chênh lệch thời điểm kỹ năng đánh trúng không còn khiến điểm Boss Thế Giới bị loại.\n• Đã sửa lỗi chạm vào cửa sổ khác lại kích hoạt khung chat phía sau.\n• Xem kết quả tự động kiểm tra bản cập nhật trong Cài đặt."
+        },
+        "de": {
+          "title": "0.46.0 · Banditenpass und erneute Beschwörung",
+          "body": "• Überspringe die Wartezeit am Banditenpass mit einem Werbevideo.\n• Wiederhole die kostenlose oder werbefinanzierte Begleiterbeschwörung direkt im Ergebnisfenster.\n• Abweichende Trefferzeiten von Fähigkeiten führen beim Weltboss nicht mehr zum Ausschluss.\n• Berührungen anderer Fenster aktivieren nicht mehr den Chat im Hintergrund.\n• Das Ergebnis der automatischen Updateprüfung ist in den Einstellungen sichtbar."
+        }
+      }
+    },
+    {
       "id": "release-0450-code45",
       "kind": "patch",
       "published_on": "2027-01-02",
